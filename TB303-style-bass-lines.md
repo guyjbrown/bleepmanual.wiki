@@ -1,7 +1,7 @@
 # TB-303 style bass lines
 
 ```
-      t = 0.12 -- time step
+      t = 0.125 
 
       use_synth("rolandtb")
 

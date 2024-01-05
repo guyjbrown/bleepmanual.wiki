@@ -1,5 +1,3 @@
-# TB-303 style bass lines
-
 ```
       t = 0.125 
 

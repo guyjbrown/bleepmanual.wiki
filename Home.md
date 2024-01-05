@@ -4,8 +4,13 @@ Bleep is an experimental live coding platform and is very much a work in progres
 
 ## Core language
 
-* play_pattern - play patterns of notes
-* drum_pattern - play patterns of drum sounds
+* play
+* sleep
+* use_synth
+* push_fx
+* pop_fx
+* play_pattern
+* drum_pattern
 
 ## Examples and musical structures
 

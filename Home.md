@@ -4,7 +4,7 @@ Bleep is an experimental live coding platform and is very much a work in progres
 
 ## Core language
 
-* play
+* [play](play)
 * sleep
 * use_synth
 * push_fx

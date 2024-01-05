@@ -14,5 +14,5 @@ Bleep is an experimental live coding platform and is very much a work in progres
 
 ## Examples and musical structures
 
-* [TB-303 style bass lines](https://github.com/guyjbrown/bleepmanual/wiki/TB303-style-bass-lines)
+* [TB-303 style bass lines](TB303-style-bass-lines.md)
 * [Gamelan](https://github.com/guyjbrown/bleepmanual/wiki/Gamelan)

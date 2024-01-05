@@ -1,6 +1,4 @@
-# Welcome to the Bleep Manual
-
-Bleep is an experimental live coding platform and is very much a work in progress. This wiki contains some code examples.
+Welcome to the Bleep manual. Bleep is an experimental live coding platform and is very much a work in progress. This wiki contains some code examples.
 
 ## Core language
 

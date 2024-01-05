@@ -1,4 +1,4 @@
-**play**
+# play
 
 ```
 play(note,params)
@@ -15,7 +15,7 @@ play(C4)
 ```
 ```params``` is an optional list with standard parameters ```level``` (sound level in the range 0-1) and ```duration``` (in beats). Other parameters specific to the current synth can be specified such as ```cutoff``` and ```detune```.
 
-**Examples**
+### Examples
 
 ```
 play(28)

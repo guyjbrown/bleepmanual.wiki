@@ -14,4 +14,8 @@ Welcome to the Bleep manual. Bleep is an experimental live coding platform and i
 
 * [TB-303 style bass lines](TB303-style-bass-lines)
 * [Gamelan](Gamelan)
-* [Test](Test)
+
+## Synths
+
+* [hammond](hammond)
+

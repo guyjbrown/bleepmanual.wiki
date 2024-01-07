@@ -1,5 +1,5 @@
 ## Catholic Style (```catholicstyle```)
-Hollow synth reminiscent of the lead in King in a Catholic Style by China Crisis
+Hollow synth reminiscent of the lead in the song King in a Catholic Style by China Crisis
 
 Author: Guy Brown
 

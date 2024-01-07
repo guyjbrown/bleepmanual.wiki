@@ -17,5 +17,6 @@ Welcome to the Bleep manual. Bleep is an experimental live coding platform and i
 
 ## Synths
 
+* [catholicstyle](catholicstyle)
 * [hammond](hammond)
 * [voxhumana](voxhumana)

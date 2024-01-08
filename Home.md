@@ -20,5 +20,5 @@ Welcome to the Bleep manual. Bleep is an experimental live coding platform and i
 * [catholicstyle](catholicstyle)
 * [choir](choir)
 * [hammond](hammond)
-* [twoopfm](twoopfm)
+* [fmpluck](fmpluck)
 * [voxhumana](voxhumana)

@@ -16,14 +16,15 @@ Author: Guy J Brown
 | ```volume``` | 0 | 1 | 0.8 | master volume control |
 ### WebAudio graph
 ```mermaid
-graph TD;	carrier-->vca;
-	vca-->audio;
-	modulator-->gain;
-	gain-->mix;
-	mix-->carrier;
-	carrier-->feedback;
-	feedback-->mix;
-	carenv-.->vca;
-	modenv-.->gain;
+graph TD;
+   carrier_id(["SIN-OSC:carrier"])-->vca_id("VCA:vca");
+   vca_id("VCA:vca")-->audio_id("audio");
+   modulator_id(["SIN-OSC:modulator"])-->gain_id("VCA:gain");
+   gain_id("VCA:gain")-->mix_id("VCA:mix");
+   mix_id("VCA:mix")-->carrier_id(["SIN-OSC:carrier"]);
+   carrier_id(["SIN-OSC:carrier"])-->feedback_id("VCA:feedback");
+   feedback_id("VCA:feedback")-->mix_id("VCA:mix");
+   carenv_id[/"DECAY:carenv"\]-.->vca_id("VCA:vca");
+   modenv_id[/"DECAY:modenv"\]-.->gain_id("VCA:gain");
 ```
 ### Examples

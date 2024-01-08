@@ -14,6 +14,7 @@ Author: Guy J Brown
 | ```op1_mod_decay``` | 0.1 | 10 | 2 | modulator decay |
 | ```op1_car_decay``` | 0.1 | 10 | 2 | carrier decay |
 | ```volume``` | 0 | 1 | 0.8 | master volume control |
+### WebAudio graph
 ```mermaid
 graph TD;	carrier-->vca;
 	vca-->audio;
@@ -23,3 +24,4 @@ graph TD;	carrier-->vca;
 	carrier-->feedback;
 	feedback-->mix;
 ```
+### Examples

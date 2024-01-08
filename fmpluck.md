@@ -23,5 +23,7 @@ graph TD;	carrier-->vca;
 	mix-->carrier;
 	carrier-->feedback;
 	feedback-->mix;
+	carenv-.->vca;
+	modenv-.->gain;
 ```
 ### Examples

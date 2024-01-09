@@ -1,4 +1,4 @@
-## choir (```choir```)
+## Choir (```choir```)
 An ahhhh choir sound best in C2-C3 range
 
 Author: Guy Brown

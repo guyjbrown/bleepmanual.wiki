@@ -1,5 +1,5 @@
-## Default patch (```default```)
-A very simple default patch
+## Ninth chord (```ninth```)
+Atmospheric chord with added ninth.
 
 Author: Guy J Brown
 

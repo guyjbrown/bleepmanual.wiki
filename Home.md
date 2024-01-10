@@ -25,4 +25,5 @@ Welcome to the Bleep manual. Bleep is an experimental live coding platform and i
 * [funkybass](funkybass)
 * [ninth](ninth)
 * [softlead](softlead)
+* [submarine](submarine)
 * [voxhumana](voxhumana)

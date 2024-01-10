@@ -1,0 +1,1 @@
+```play_pattern``` plays a sequence of notes and has the following form:

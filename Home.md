@@ -7,8 +7,8 @@ Welcome to the Bleep manual. Bleep is an experimental live coding platform and i
 * use_synth
 * push_fx
 * pop_fx
-* play_pattern
-* drum_pattern
+* [play_pattern](play_pattern)
+* [drum_pattern](drum_pattern)
 
 ## Examples and musical structures
 

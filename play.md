@@ -1,7 +1,7 @@
 ```
 play(note,params)
 ```
-```note``` is a MIDI note number in the range 0 to 127 and can be fractional.
+```note``` is a MIDI note number in the range 0 to 127 and can be fractional (in other words, unlike on a piano keyboard you can play pitches "in between the keys").
 
 Constants are defined for MIDI note numbers in the range A0 (21) to G9 (127). Sharps are denoted by s (such as Gs3), there is no notation for flats.
 

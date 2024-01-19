@@ -17,6 +17,11 @@ play(C4)
 
 ```
 use_synth("sawlead")
+play(D3)
+```
+
+```
+use_synth("sawlead")
 play(C4,{duration=0.125})
 ```
 

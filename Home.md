@@ -35,6 +35,7 @@ Welcome to the Bleep manual. Bleep is an experimental live coding platform and i
 * [ninth](ninth)
 * [noisehat](noisehat)
 * [randomblips](randomblips)
+* [saveaprayer](saveaprayer)
 * [softlead](softlead)
 * [submarine](submarine)
 * [supersaw](supersaw)

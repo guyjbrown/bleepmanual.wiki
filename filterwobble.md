@@ -1,7 +1,7 @@
 ## Pitch and filter wobbles (```filterwobble```)
 A demo of how to modulate pitch and filter cutoff with a square-wave LFO, try this with a high pitch.
 
-Author: Guy Brown
+Author: Guy J Brown
 
 ### Parameters
 

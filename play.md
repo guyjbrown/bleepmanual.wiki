@@ -16,9 +16,14 @@ play(C4)
 **Examples**
 
 ```
+use_synth("sawlead")
 play(28)
+sleep(1)
 play(G7)
+sleep(1)
 play(Cs4)
+sleep(1)
 play(C4,{duration=0.125})
+sleep(1)
 play(35,{cutoff=650,resonance=2,level=0.6})
 ```

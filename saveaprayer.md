@@ -23,3 +23,29 @@ graph TD;
    env_id[/"ADSR:env"\]-.->vca_id("VCA:vca");
 ```
 ### Examples
+
+```
+use_synth("saveaprayer")
+push_fx("roland_chorus", {wetLevel=1,dryLevel=0})
+push_fx("mono_delay", {wetLevel=0.3,delay=0.375,pan=0.5,feedback=0.1})
+push_fx("reverb", {wetLevel=0.2})
+
+-- melody line
+
+duran = ring({D4,E4,F4,A4,C5,A4,C5,A4})
+
+-- make 8 identical pedal notes
+
+pedal = const_ring(8, D3)
+
+-- combine them
+
+duran_duran = duran:merge(pedal)
+
+for i = 1, 2 do
+    duran_duran:map(function (n)
+    play(n, {duration=0.12,level=1})
+    sleep(0.125)
+    end)
+end
+```

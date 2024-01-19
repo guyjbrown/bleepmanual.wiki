@@ -1,5 +1,9 @@
 Welcome to the Bleep manual. Bleep is an experimental live coding platform and is a work in progress. 
 
+## What is Bleep?
+
+* [About Bleep and Lua](About-Bleep-and-Lua)
+
 ## Core language
 
 * [play](play)

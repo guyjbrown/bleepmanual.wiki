@@ -1,5 +1,5 @@
 ## Square wave arpeggiator sound (```saveaprayer```)
-A square wave arpeggiator sound based on the track Save a prayer by Duran Duran. Add Roland Chorus and delay at 0.75 beats, apply mascara and play on a yacht in the Carribean.
+A square wave arpeggiator sound based on the track Save a Prayer by Duran Duran. Add Roland Chorus and delay at 0.75 beats, apply mascara and play on a yacht in the Carribean.
 
 Author: Guy J Brown
 

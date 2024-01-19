@@ -31,6 +31,7 @@ Welcome to the Bleep manual. Bleep is an experimental live coding platform and i
 * [dogbass](dogbass)
 * [elpiano](elpiano)
 * [hammond](hammond)
+* [filterwobble](filterwobble)
 * [fmpluck](fmpluck)
 * [funkybass](funkybass)
 * [ninth](ninth)

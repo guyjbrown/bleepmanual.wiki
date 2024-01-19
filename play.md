@@ -17,21 +17,6 @@ play(C4)
 
 ```
 use_synth("sawlead")
-play(28)
-```
-
-```
-use_synth("sawlead")
-play(G7)
-```
-
-```
-use_synth("sawlead")
-play(Cs4)
-```
-
-```
-use_synth("sawlead")
 play(C4,{duration=0.125})
 ```
 

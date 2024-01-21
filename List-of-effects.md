@@ -38,11 +38,10 @@
 
 | Parameter name | Description | Range |
 | ---------------| ------------| ----- |
-| ``rate`` | rate of the flanger (Hz) | 0.1 to 10 |
-| ``spread`` | extent of stereo effect | 0 to 1 |
-| ``feedback`` | amount of feedback in the flanger network | 0 to 1 |
-| ``depth`` | the depth of the flanger effect | 0 to 1 |
-| ``resonance`` | set the resonance, larger number give a stronger effect | 0 to 1 |
+| ``rate`` | Rate of the flanger (Hz) | 0.1 to 10 |
+| ``delay`` | The delay of the flanger (ms) | 0.1 to 10 |
+| ``feedback`` | Amount of feedback, higher values give a stronger effect | 0 to 1 |
+| ``depth`` | The maximum deviation from the delay (ms) | 0 to 10 |
 
 ### mono_delay
 

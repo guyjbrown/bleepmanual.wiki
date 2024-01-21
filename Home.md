@@ -27,20 +27,6 @@ Welcome to the Bleep manual. Bleep is an experimental live coding platform and i
 
 * [List of synths available](List-of-synths-available)
 
-* [catholicstyle](catholicstyle)
-* [childhood](childhood)
-* [choir](choir)
-* [dogbass](dogbass)
-* [elpiano](elpiano)
-* [hammond](hammond)
-* [filterwobble](filterwobble)
-* [fmpluck](fmpluck)
-* [funkybass](funkybass)
-* [ninth](ninth)
-* [noisehat](noisehat)
-* [randomblips](randomblips)
-* [saveaprayer](saveaprayer)
-* [softlead](softlead)
-* [submarine](submarine)
-* [supersaw](supersaw)
-* [voxhumana](voxhumana)
+## Effects
+
+* [List of effects available](List-of-effects-available)

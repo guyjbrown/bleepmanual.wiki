@@ -1,1 +1,1 @@
-[Home](home)
+[Home](home) | Samples | Synths | Effects

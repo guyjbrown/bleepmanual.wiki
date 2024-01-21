@@ -1,5 +1,20 @@
 ### auto_pan
+
+| Parameter name | Description | Range |
+| ---------------| ------------| ----- |
+| ``rate`` | rate of panning (Hz) | 0.1 to 10 |
+| ``spread`` | extent of stereo effect | 0 to 1 |
+
 ### compressor
+
+| Parameter name | Description | Range |
+| ---------------| ------------|-------|
+| ``threshold`` | Decibel value above which compression starts | -100 to 0 |
+| ``knee`` | The sound level in decibels at which the compression kicks in | 0 to 40 |
+| ``ratio`` | The amound of change in dB needed in the input for a 1 dB change in the output | 1 to 20 |
+| ``attack`` | Amount of time to reduce the gain by 10dB (in seconds) | 0 to 1 |
+| ``release`` | Time required to adapt rate back up by 10 dB (in seconds) | 0 to 1 |
+
 ### deep_phaser
 ### distortion
 ### flanger

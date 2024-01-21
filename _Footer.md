@@ -1,1 +1,1 @@
-What is Bleep? | Core language | Examples | [Samples](list-of-samples) | [Synths](list-of-synths) | [Effects](list-of-effects)
+[Home](home) | What is Bleep? | Core language | Examples | [Samples](list-of-samples) | [Synths](list-of-synths) | [Effects](list-of-effects)

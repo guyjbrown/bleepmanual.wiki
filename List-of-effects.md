@@ -16,6 +16,15 @@
 | ``release`` | Time required to adapt rate back up by 10 dB (in seconds) | 0 to 1 |
 
 ### deep_phaser
+
+| Parameter name | Description | Range |
+| ---------------| ------------| ----- |
+| ``rate`` | rate of the phaser (Hz) | 0.1 to 10 |
+| ``spread`` | extent of stereo effect | 0 to 1 |
+| ``feedback`` | amount of feedback in the phaser network | 0 to 1 |
+| ``depth`` | the depth of the phaser effect | 0 to 1 |
+| ``resonance`` | set the resonance, larger number give a stronger effect | 0 to 1 |
+
 ### distortion
 
 | Parameter name | Description | Range |
@@ -39,6 +48,24 @@
 | ``bandwidth`` | Bandwidth of the bandpass filter | 0.1 to 100 |
 
 ### pico_pebble
+
+| Parameter name | Description | Range |
+| ---------------| ------------| ----- |
+| ``rate`` | rate of the phaser (Hz) | 0.1 to 10 |
+| ``spread`` | extent of stereo effect | 0 to 1 |
+| ``feedback`` | amount of feedback in the phaser network | 0 to 1 |
+| ``depth`` | the depth of the phaser effect | 0 to 1 |
+| ``resonance`` | set the resonance, larger number give a stronger effect | 0 to 1 |
+
 ### roland_chorus
 ### stereo_delay
 ### thick_phaser
+
+| Parameter name | Description | Range |
+| ---------------| ------------| ----- |
+| ``rate`` | rate of the phaser (Hz) | 0.1 to 10 |
+| ``spread`` | extent of stereo effect | 0 to 1 |
+| ``feedback`` | amount of feedback in the phaser network | 0 to 1 |
+| ``depth`` | the depth of the phaser effect | 0 to 1 |
+| ``resonance`` | set the resonance, larger number give a stronger effect | 0 to 1 |
+

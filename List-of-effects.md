@@ -36,6 +36,14 @@
 
 ### flanger
 
+| Parameter name | Description | Range |
+| ---------------| ------------| ----- |
+| ``rate`` | rate of the flanger (Hz) | 0.1 to 10 |
+| ``spread`` | extent of stereo effect | 0 to 1 |
+| ``feedback`` | amount of feedback in the flanger network | 0 to 1 |
+| ``depth`` | the depth of the flanger effect | 0 to 1 |
+| ``resonance`` | set the resonance, larger number give a stronger effect | 0 to 1 |
+
 ### mono_delay
 
 ### overdrive

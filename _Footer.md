@@ -1,1 +1,1 @@
-[Home](home) | [What is Bleep?](about-bleep-and-lua) | [Core language](core-language) | Examples and musical structures | [Samples](list-of-samples) | [Synths](list-of-synths) | [Effects](list-of-effects)
+[Home](home)

@@ -1,1 +1,1 @@
-[Home](home) | Samples | Synths | Effects
+[Home](home) | Samples | Synths | Effects | [Reverbs](list-of-reverbs) | [Microphones](list-of-microphones)

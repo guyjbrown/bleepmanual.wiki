@@ -19,14 +19,14 @@ Welcome to the Bleep manual. Bleep is an experimental live coding platform and i
 
 ## Samples
 
-* [List of samples available](List-of-samples-available)
+* [List of samples](List-of-samples-available)
 
 ## Synths
 
-* [List of synths available](List-of-synths-available)
+* [List of synths](List-of-synths-available)
 
 ## Effects
 
 * push_fx
 * pop_fx
-* [List of effects available](List-of-effects-available)
+* [List of effects](List-of-effects-available)

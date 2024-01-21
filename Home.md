@@ -9,8 +9,6 @@ Welcome to the Bleep manual. Bleep is an experimental live coding platform and i
 * [play](play)
 * [sleep](sleep)
 * use_synth
-* push_fx
-* pop_fx
 * [play_pattern](play_pattern)
 * [drum_pattern](drum_pattern)
 
@@ -29,4 +27,6 @@ Welcome to the Bleep manual. Bleep is an experimental live coding platform and i
 
 ## Effects
 
+* push_fx
+* pop_fx
 * [List of effects available](List-of-effects-available)

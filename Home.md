@@ -25,6 +25,8 @@ Welcome to the Bleep manual. Bleep is an experimental live coding platform and i
 
 ## Synths
 
+* [List of synths available](List-of-synths-available)
+
 * [catholicstyle](catholicstyle)
 * [childhood](childhood)
 * [choir](choir)

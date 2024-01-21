@@ -1,0 +1,11 @@
+* auto_pan
+* compressor
+* distortion
+* overdrive
+* mono_delay
+* stereo_delay
+* flanger
+* deep_phaser
+* thick_phaser
+* pico_pebble
+* roland_chorus

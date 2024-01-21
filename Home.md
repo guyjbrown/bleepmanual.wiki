@@ -23,7 +23,7 @@ Welcome to the Bleep manual. Bleep is an experimental live coding platform and i
 
 ## Synths
 
-* [List of synths](List-of-synths-available)
+* [List of synths](List-of-synths)
 
 ## Effects
 

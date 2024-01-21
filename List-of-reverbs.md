@@ -1,4 +1,4 @@
-Reverbs simulate the effect of room reverberation. To use one, include it name in a ``push_fx`` statement. For example:
+Reverbs simulate the effect of room reverberation. To use one, write its name in a ``push_fx`` statement. For example:
 
 ```
 push_fx("reverb_large")

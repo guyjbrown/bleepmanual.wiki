@@ -17,6 +17,14 @@
 
 ### deep_phaser
 ### distortion
+
+| Parameter name | Description | Range |
+| ---------------| ------------|-------|
+| ``preGain`` | Gain before distortion is applied | typically 0.5 to 10 |
+| ``postGain`` | Gain after distortion is applied | typically 0.1 to 1 |
+| ``frequency`` | Center frequency of the bandpass filter (Hz) | typically around 1500 Hz |
+| ``bandwidth`` | Bandwidth of the bandpass filter | 0.1 to 100 |
+
 ### flanger
 ### mono_delay
 ### overdrive

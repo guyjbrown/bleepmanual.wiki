@@ -1,3 +1,5 @@
+Typical base line:
+
 ```
 use_synth("rolandtb")
 tim = 0.125

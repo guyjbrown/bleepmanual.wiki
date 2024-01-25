@@ -1,4 +1,4 @@
-An example of the use of microtonal scales. The lower line plays on every third note of the upper line, making a polyrhythm.
+An example of the use of microtonal scales. The modulus operator (%) is used to make the lower line play on every third note of the upper line. An interesting polyrhythm is the result.
 
 ```
 use_synth("fmbell")

@@ -14,5 +14,6 @@ You'll hear a bell-like sound lasting for one second. C4 is the pitch, correspon
 
 If all this stuff about note names confuses you, don't worry. You can just use numbers to represent the notes. They go up from 21 (A0) to 127 (G9). Try this:
 ```
-play(64)
+play(60)
 ```
+You'll hear the same note, since 60 and C4 are the same thing. 

@@ -18,6 +18,4 @@ play(60)
 ```
 You'll hear the same note, since 60 and C4 are the same thing. 
 
-![](https://github.com/guyjbrown/bleepmanual/blob/main/experiment.png)
-
-Experiment! Try using play with different numbers or note names.
+![](https://github.com/guyjbrown/bleepmanual/blob/main/experiment.png) Now experiment! Try using play with different numbers or note names.

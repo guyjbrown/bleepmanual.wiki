@@ -17,4 +17,6 @@ If all this stuff about note names confuses you, don't worry. You can just use n
 play(60)
 ```
 You'll hear the same note, since 60 and C4 are the same thing. 
+
 ![](https://github.com/guyjbrown/bleepmanual/blob/main/experiment.png)
+Experiment! Try using play with different numbers or note names.

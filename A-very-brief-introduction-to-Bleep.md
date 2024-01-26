@@ -35,7 +35,7 @@ Now experiment! Add more ``play`` and ``sleep`` commands and try to make a nice 
 
 ### Making different sounds
 
-That's enough bong sounds. Let's make something more exciting, such as a drum loop. We can do this by playing a sample:
+That's enough bell sounds. Let's make something more exciting, such as a drum loop. We can do this by playing a sample:
 
 ```
 sample("loop_amen")

@@ -10,6 +10,9 @@ To make your first sound, type this into a code box and press "cue" or "run".
 ```
 play(C4)
 ```
-You'll hear a bell-like sound lasting for one second. C4 is the pitch, corresponding to a note on the piano keyboard (in this case, C in the 4th octave). Play around with the values. Note names are C, Cs, D, Ds, E, F, Fs, G, Gs, A, As, B where "s" means "sharp". Notes range from C1 to C8. 
+You'll hear a bell-like sound lasting for one second. C4 is the pitch, corresponding to a note on the piano keyboard (in this case, C in the 4th octave). Play around with the values. Note names are C, Cs, D, Ds, E, F, Fs, G, Gs, A, As, B where "s" means "sharp". Notes range from A0 to G9. A0 is so low you will barely hear it. G9 is so high that it will annoy dogs.
 
-If all this stuff about note names confuses you, don't worry. You can just use numbers to represent the notes. They go up from 
+If all this stuff about note names confuses you, don't worry. You can just use numbers to represent the notes. They go up from 21 (A0) to 127 (G9). Try this:
+```
+play(64)
+```

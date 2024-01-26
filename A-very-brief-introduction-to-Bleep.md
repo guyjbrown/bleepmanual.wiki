@@ -19,3 +19,14 @@ play(60)
 You'll hear the same note, since 60 and C4 are the same thing. 
 
 Now experiment! Try using ``play`` with different numbers or note names.
+
+### Making more than one bleep
+
+Now try this:
+
+```
+play(C4)
+sleep(1)
+play(C5)
+```
+You will hear two tones. The second one is an octave higher and the first and they are space one second apart.

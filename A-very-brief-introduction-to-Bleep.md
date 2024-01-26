@@ -33,4 +33,10 @@ You will hear two tones. The second one is an octave higher than the first and t
 
 Now experiment! Add more ``play`` and ``sleep`` commands and try to make a nice tune. 
 
+### Making different sounds
 
+That's enough bong sounds. Let's make something more exciting, such as a drum loop. We can do this by playing a sample:
+
+```
+sample("loop_amen")
+```

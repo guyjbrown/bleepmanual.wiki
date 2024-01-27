@@ -3,6 +3,7 @@ Welcome to the Bleep manual. Bleep is an experimental live coding platform and i
 ## What is Bleep?
 
 * [Your first bleeps](Your-first-bleeps)
+* [Using different synths](Using-different-synths)
 * [About Bleep and Lua](About-Bleep-and-Lua)
 
 ## Core language

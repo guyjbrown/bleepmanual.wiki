@@ -40,3 +40,12 @@ That's enough bell sounds. Let's make something more exciting, such as a drum lo
 ```
 sample("loop_amen")
 ```
+You can have some fun making the sample play at different speeds, using a parameter called ``rate``. Parameters are values that we can set to change how things happen in the program, and we list them in curly braces. The ``rate`` parameter controls the speed that a sample plays back, so for example if we set it to 2 then it will play twice as fast as usual. Try this:
+
+```
+sample("loop_amen", {rate=2})
+sleep(1)
+sample("loop_amen", {rate=0.5})
+```
+
+🚀 Now experiment! Try different rates to get different sounds. Then try some different samples by using different names. You can find a list of all the same names [here]().

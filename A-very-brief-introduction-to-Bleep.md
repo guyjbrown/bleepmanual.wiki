@@ -18,7 +18,7 @@ play(60)
 ```
 You'll hear the same note, since 60 and C4 are the same thing. 
 
-Now experiment! Try using ``play`` with different numbers or note names.
+🚀 Now experiment! Try using ``play`` with different numbers or note names.
 
 ### Making more than one bleep
 

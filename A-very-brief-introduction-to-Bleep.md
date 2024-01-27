@@ -29,7 +29,7 @@ play(C4)
 sleep(1)
 play(C5)
 ```
-You will hear two tones. The second one is an octave higher than the first and they are spaced one second apart. This is a sequence of instructions - in other words, a computer program! The computer starts at the top of the list of instructions and works down. So this program says: play a note, wait a bit, play another note. 
+You will hear two tones. The second one is an octave higher than the first and they are spaced one second apart. This is a sequence of instructions - in other words, a computer program! The computer starts at the top of the list of instructions and works down. So this program says: play a note, then wait a bit, then play another note. 
 
 :rocket: Now experiment! Add more ``play`` and ``sleep`` commands and try to make a nice tune. 
 

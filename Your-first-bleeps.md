@@ -33,7 +33,7 @@ You will hear two tones. The second one is an octave higher than the first and t
 
 :rocket: Now experiment! Add more ``play`` and ``sleep`` commands and try to make a nice tune. 
 
-### Making different sounds
+### Playing samples
 
 That's enough bell sounds. Let's make something more exciting, such as a drum loop. We can do this by playing a sample:
 

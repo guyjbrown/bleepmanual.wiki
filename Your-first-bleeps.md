@@ -44,7 +44,7 @@ You can have some fun making the sample play at different speeds, using a parame
 
 ```
 sample("loop_amen", {rate=2})
-sleep(1)
+sleep(2)
 sample("loop_amen", {rate=0.5})
 ```
 

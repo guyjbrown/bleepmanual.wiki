@@ -5,7 +5,10 @@ In Bleep, a **synth** is a program that makes a particular kind of sound (like a
 ```
 use_synth("voxhumana")
 play(C5)
-sleep(3)
+sleep(2)
 use_synth("funkybass")
 play(C3)
 ```
+Notice that we have introduced a new command called ``use_synth``. We write the name of the synth we want to use in quotes and this synth will be used to make sounds with the ``play`` command until we select a different synth. 
+
+🚀 Now experiment! There is a list of available synths [here](list-of-synths). Select different ones and see how they sound.

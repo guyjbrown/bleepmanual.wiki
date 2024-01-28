@@ -13,7 +13,7 @@ Notice that we have introduced a new command here called ``use_synth``, in which
 
 🚀 Now experiment! There is a list of available synths [here](list-of-synths). Select different ones and see how they sound.
 
-If you look at the synth documentation you'll see that they have various different parameters. Quite a few synths have a **filter** which removes certain frequencies to make the sound more dull or bright. We typically set the value of the filter using a ``cutoff`` parameter like this:
+If you look at the synth documentation you'll see that each one has a number of different parameters. Quite a few synths have a **filter** which removes certain frequencies to make the sound more dull or bright. We typically set the value of the filter using a ``cutoff`` parameter like this:
 
 ```
 use_synth("rolandtb")

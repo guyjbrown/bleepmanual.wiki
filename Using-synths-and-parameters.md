@@ -38,7 +38,7 @@ play(D3,{cutoff=800, resonance=0.8})
 
 ### Playing notes with different durations
 
-Another common parameter is to set the duration of a note. By default this is 1 beat, but you'll often want shorter or longer notes. We can do this by using the ``duration`` parameter:
+So far all the notes we have played have had the same duration. By default this is set to 1 beat, but you'll often want shorter or longer notes. We can change this by setting the value of the ``duration`` parameter:
 
 ```
 use_synth("rolandtb")

@@ -21,3 +21,4 @@ play(D3,{cutoff=800})
 sleep(2)
 play(D3,{cutoff=2000})
 ```
+Notice that the second note is brighter than the first. The cutoff parameter is a frequency in Hz. In the first note, only frequencies below 800 Hz are passed by the filter. In the second note, frequencies up to 2000 Hz are passed so the note sounds brighter.

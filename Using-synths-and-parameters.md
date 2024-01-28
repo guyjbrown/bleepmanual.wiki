@@ -42,11 +42,10 @@ So far all the notes we have played have had the same duration. By default this 
 
 ```
 use_synth("rolandtb")
-play(D3,{duration=0.75)
+play(D3,{duration=0.5})
 sleep(1)
-play(D3,{duration=0.2})
-sleep(0.25)
-play(D3,{duration=0.2})
-sleep(0.25)
+play(D3,{duration=0.25})
+sleep(0.5)
+play(D3,{duration=0.25})
 ```
 

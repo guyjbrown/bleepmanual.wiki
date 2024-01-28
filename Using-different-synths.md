@@ -13,6 +13,8 @@ Notice that we have introduced a new command here called ``use_synth``, in which
 
 🚀 Now experiment! There is a list of available synths [here](list-of-synths). Select different ones and see how they sound.
 
+### Setting parameters
+
 If you look at the synth documentation you'll see that each one has a number of different parameters. Quite a few synths have a **filter** which removes certain frequencies to make the sound more dull or bright. We typically set the value of the filter using a ``cutoff`` parameter like this:
 
 ```
@@ -33,3 +35,18 @@ play(D3,{cutoff=800, resonance=0.8})
 ```
 
 🚀 Now experiment! Select a synth and look up the parameters for it. Write some code that plays a few notes, varying the parameters to get different sounds.
+
+### Playing notes with a particular duration
+
+Another common parameter is to set the duration of a note. By default this is 1 beat, but you'll often want shorter or longer notes. We can do this by using the ``duration`` parameter:
+
+```
+use_synth("rolandtb")
+play(D3,{duration=0.75)
+sleep(1)
+play(D3,{duration=0.2})
+sleep(0.25)
+play(D3,{duration=0.2})
+sleep(0.25)
+```
+

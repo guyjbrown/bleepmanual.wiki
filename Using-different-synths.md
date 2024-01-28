@@ -22,3 +22,14 @@ sleep(2)
 play(D3,{cutoff=2000})
 ```
 Notice that the second note is brighter than the first. The cutoff parameter is a frequency value in Hz. In the first note, only frequencies below 800 Hz are passed by the filter. In the second note, frequencies up to 2000 Hz are passed so the note sounds brighter.
+
+You can set more than one parameter at a time. For example, a filter also has a **resonance** parameter. If the resonance is a high value, frequencies close to the cutoff frequency are boosted and you get a squelchy sound which is typical of acid bass lines. Try this:
+
+```
+use_synth("rolandtb")
+play(D3,{cutoff=800, resonance=0})
+sleep(2)
+play(D3,{cutoff=800, resonance=0.8})
+```
+
+🚀 Now experiment! Select a synth and look up the parameters for it. Write some code that plays a few notes, varying the parameters to get different sounds.

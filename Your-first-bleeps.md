@@ -49,3 +49,5 @@ sample("loop_amen", {rate=0.5})
 ```
 
 🚀 Now experiment! Try different rates to get different sounds. Then try some different samples by using different names. You can find a list of all the same names [here](list-of-samples).
+
+**Next**: [Using different synths](using-different-synths)

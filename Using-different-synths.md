@@ -9,6 +9,15 @@ sleep(2)
 use_synth("funkybass")
 play(C3)
 ```
-Notice that we have introduced a new command called ``use_synth``. We write the name of the synth we want to use in quotes. This synth will then be used to make sounds with the ``play`` command until we select a different synth. 
+Notice that we have introduced a new command here called ``use_synth``, in which you specify the name of a synth in quotes. This synth will then be used to make sounds with the ``play`` command until we select a different synth. 
 
 🚀 Now experiment! There is a list of available synths [here](list-of-synths). Select different ones and see how they sound.
+
+If you look at the synth documentation you'll see that they have various different parameters. Quite a few synths have a **filter** which removes certain frequencies to make the sound more dull or bright. We typically set the value of the filter using a ``cutoff`` parameter like this:
+
+``
+use_synth("rolandtb")
+play(D3,{cutoff=800})
+sleep(2)
+play(D3,{cutoff=2000})
+```

@@ -24,7 +24,7 @@ Welcome to the Bleep manual. Bleep is an experimental live coding platform and i
 * [play_pattern](play_pattern)
 * [drum_pattern](drum_pattern)
 
-## Examples and musical structures
+## Code examples
 
 * [TB-303 style bass lines](TB303-style-bass-lines)
 * [Gamelan](Gamelan)

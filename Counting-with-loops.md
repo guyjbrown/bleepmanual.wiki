@@ -5,8 +5,8 @@ Very often, we want to repeat part of a Bleep program a number of times; for exa
 ```
 use_synth("rolandtb")
 for i=1,4 do
-play(C4,{duration=0.2})
-sleep(0.25)
+   play(C4,{duration=0.2})
+   sleep(0.25)
 end
 ```
 
@@ -30,8 +30,8 @@ This should play a sequence of notes covering one octave (it's actually a **chro
 ```
 use_synth("fmbell")
 for note=72,60,-1 do
-play(note,{duration=0.2})
-sleep(0.25)
+   play(note,{duration=0.2})
+   sleep(0.25)
 end
 ```
 We can use a loop to control other parameters too. Here we are counting values from 500, 600, 700 ... 1500 and using this to control the cutoff of a filter:
@@ -39,8 +39,8 @@ We can use a loop to control other parameters too. Here we are counting values f
 ```
 use_synth("rolandtb")
 for c=500,1500,100 do
-play(D3,{duration=0.18,cutoff=c})
-sleep(0.25)
+   play(D3,{duration=0.18,cutoff=c})
+   sleep(0.25)
 end
 ```
 

@@ -4,6 +4,16 @@ Welcome to the Bleep manual. Bleep is an experimental live coding platform and i
 
 * [Your first bleeps](Your-first-bleeps)
 * [Using different synths](Using-different-synths)
+* [Counting with loops](Counting-with-loops)
+* [Making decisions](making-decisions)
+* [Playing note patterns](Playing-note-patterns)
+* [Playing drum patterns](Playing-drum-patterns)
+* [Scales](scales)
+* [Rings](rings)
+* [Reverb and delay](reverb-and-delay)
+* [Modulation effects](modulation-effects)
+* [Distortion and overdrive](distortion-and-overdrive)
+* [Other effects](other-effects)
 * [About Bleep and Lua](About-Bleep-and-Lua)
 
 ## Core language

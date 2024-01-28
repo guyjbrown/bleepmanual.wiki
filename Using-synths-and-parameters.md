@@ -36,7 +36,7 @@ play(D3,{cutoff=800, resonance=0.8})
 
 🚀 Now experiment! Select a synth and look up the parameters for it. Write some code that plays a few notes, varying the parameters to get different sounds.
 
-### Playing notes with a particular duration
+### Playing notes with different durations
 
 Another common parameter is to set the duration of a note. By default this is 1 beat, but you'll often want shorter or longer notes. We can do this by using the ``duration`` parameter:
 

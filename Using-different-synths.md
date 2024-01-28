@@ -15,7 +15,7 @@ Notice that we have introduced a new command here called ``use_synth``, in which
 
 If you look at the synth documentation you'll see that they have various different parameters. Quite a few synths have a **filter** which removes certain frequencies to make the sound more dull or bright. We typically set the value of the filter using a ``cutoff`` parameter like this:
 
-``
+```
 use_synth("rolandtb")
 play(D3,{cutoff=800})
 sleep(2)

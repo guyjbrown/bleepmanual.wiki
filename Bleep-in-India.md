@@ -1,4 +1,4 @@
-Most software for music is embedded in the Western musical tradition. However, Bleep is built on top and Lua and can be extended in a flexible way. We have taken this approach so that we write domain-specific languages for Bleep that meet the requirements of different musical cultures, genres or the requirements of individual musicians. 
+Most software for music is embedded in the Western musical tradition. However, Bleep is built on top and Lua and can be extended in a flexible way. We have taken this approach so that we write domain-specific languages for Bleep that meet the requirements of different musical cultures, genres or the working methods of specific musicians. 
 
 We're planning to trial Bleep in some Indian schools and are very interested in collaborating with Indian musicians to adapt the language to reflect Indian musical theory and tradition. 
 

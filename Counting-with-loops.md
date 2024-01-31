@@ -21,8 +21,8 @@ We can use the loop control variable inside the loop to make a sequence of chang
 ```
 use_synth("fmbell")
 for note=60,72 do
-play(note,{duration=0.2})
-sleep(0.25)
+   play(note,{duration=0.2})
+   sleep(0.25)
 end
 ```
 This should play a sequence of notes covering one octave (it's actually a **chromatic scale**). Loops can count downwards too. Instead of adding 1 to the loop control variable each time around the loop, we could subtract 1 to make a descending scale:

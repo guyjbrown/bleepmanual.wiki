@@ -22,11 +22,11 @@ scale_table["raga_bhairav"] = { 1, 3, 1, 2, 1, 3, 1 }
 A few other Indian scales are defined in the same way:
 
 | --------- | ----------- |
-scale_table["raga_bhairavi"] | { 1, 2, 2, 2, 1, 2, 2 }
-scale_table["raga_pahadi"] | { 2, 2, 3, 2, 3 }
-scale_table["raga_pilu"] | { 2, 1, 1, 1, 2, 1, 1, 1, 1, 1 }
-scale_table["raga_marwa"] | { 1, 3, 2, 3, 2, 1 }
-scale_table["raga_yaman"] | { 2, 2, 2, 1, 2, 2, 1 }
+| raga_bhairavi | 1, 2, 2, 2, 1, 2, 2 |
+| raga_pahadi |  2, 2, 3, 2, 3 |
+| raga_pilu |  2, 1, 1, 1, 2, 1, 1, 1, 1, 1 |
+| raga_marwa | 1, 3, 2, 3, 2, 1 |
+| raga_yaman |  2, 2, 2, 1, 2, 2, 1 |
 | --------- | ----------- |
 
 We welcome feedback on this approach and contribution of additional ideas, such as how to incorporate the Aroha (ascending) and Avaroha (descending) motifs of a Raga.

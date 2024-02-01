@@ -21,14 +21,29 @@ scale_table["raga_bhairav"] = { 1, 3, 1, 2, 1, 3, 1 }
 ```
 Other scales are defined as:
 
-We welcome feedback on this approach and contribution of additional ideas, such as how to incorporate Aroha and Avroh forms of Ragas, and whether we could introduce a syllabic (bol) language for specifying tabla patterns. 
+We welcome feedback on this approach and contribution of additional ideas, such as how to incorporate Aroha and Avroh forms of Ragas.
 
 ### Samples
 
-Bleep has inherited the table samples from Sonic Pi, which are:
+Bleep has inherited the tabla samples from Sonic Pi, which are:
 
 tabla_ghe1, tabla_ghe2, tabla_ghe3, tabla_ghe4, tabla_ghe5, tabla_ghe6, tabla_ghe7, tabla_ghe8, tabla_ke1, tabla_ke2, tabla_ke3, tabla_na, tabla_na_o, tabla_na_s, tabla_re, tabla_tas1, tabla_tas2,
 tabla_tas3, tabla_te1, tabla_te2, tabla_te_m, tabla_te_ne, tabla_tun1, tabla_tun2, tabla_tun3  
+
+For example:
+
+```
+hits = {"tabla_ghe1","tabla_na","tabla_te1","tabla_na_o"}
+for i=1,#hits do
+   sample(hits[i])
+   sleep(0.2)
+end
+```
+
+We are interested in providing a syllabic (bol) language for specifying tabla patterns. Ideas are welcome. It would also be good to have a broader range of high quality tabla samples with more articulations, slides and so on.
+
+
+
 
 
 

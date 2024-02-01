@@ -13,7 +13,5 @@ notes = scale("raga_bhairav",C4,2)
 use_synth("fmbell")
 play_pattern(notes,{duration=0.25})
 ```
-
-
-```
+Todo - add list of scales and how to define in Lua
 

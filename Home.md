@@ -1,3 +1,5 @@
+![A cool synth cat](https://github.com/guyjbrown/bleepmanual/blob/main/bleep-cover.jpg)
+
 Welcome to the Bleep manual. Bleep is an experimental live coding platform and is a work in progress. 
 
 ## What is Bleep?

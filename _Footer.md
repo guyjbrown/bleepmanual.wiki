@@ -1,1 +1,1 @@
-[Home](home) | [Samples](https://github.com/guyjbrown/bleepmanual/wiki/List-of-samples) | Synths | [Effects](list-of-effects) | [Reverbs](list-of-reverbs) | [Microphones](list-of-microphones)
+[Home](home) | [Samples](https://github.com/guyjbrown/bleepmanual/wiki/List-of-samples) | [Synths](https://github.com/guyjbrown/bleepmanual/wiki/List-of-synths) | [Effects](list-of-effects) | [Reverbs](list-of-reverbs) | [Microphones](list-of-microphones)

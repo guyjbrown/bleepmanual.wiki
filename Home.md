@@ -47,3 +47,7 @@ Welcome to the Bleep manual. Bleep is an experimental live coding platform and i
 * [List of effects](List-of-effects)
 * [List of reverbs](List-of-reverbs)
 * [List of microphones](List-of-microphones)
+
+## Scales
+
+* [List of scales](List-of-scales)

@@ -29,7 +29,7 @@ A few other Indian scales are defined in the same way:
 | raga_marwa | 1, 3, 2, 3, 2, 1 |
 | raga_yaman |  2, 2, 2, 1, 2, 2, 1 |
 
-We welcome feedback on this approach and contribution of additional ideas, such as how to incorporate the Aroha (ascending) and Avaroha (descending) motifs of a Raga.
+We welcome feedback on this approach and contribution of additional ideas, such as how best to incorporate the Aroha (ascending) and Avaroha (descending) motifs of a Raga.
 
 ### Samples
 

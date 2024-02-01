@@ -21,7 +21,8 @@ scale_table["raga_bhairav"] = { 1, 3, 1, 2, 1, 3, 1 }
 ```
 A few other Indian scales are defined in the same way:
 
-
+| Scale | Intervals |
+| -------- | ---------- |
 | raga_bhairavi | 1, 2, 2, 2, 1, 2, 2 |
 | raga_pahadi |  2, 2, 3, 2, 3 |
 | raga_pilu |  2, 1, 1, 1, 2, 1, 1, 1, 1, 1 |

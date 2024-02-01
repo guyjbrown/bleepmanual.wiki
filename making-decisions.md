@@ -5,6 +5,7 @@ value = 2
 if (value<5) then
    sample("drum_heavy_kick")
 end
+sleep(1)
 if (value>3) then
    sample("drum_roll")
 end

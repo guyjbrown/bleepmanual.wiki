@@ -21,6 +21,8 @@ scale_table["raga_bhairav"] = { 1, 3, 1, 2, 1, 3, 1 }
 ```
 Other scales are defined as:
 
+TODO
+
 We welcome feedback on this approach and contribution of additional ideas, such as how to incorporate Aroha and Avroh forms of Ragas.
 
 ### Samples

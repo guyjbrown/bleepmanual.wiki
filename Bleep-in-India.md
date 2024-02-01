@@ -9,8 +9,8 @@ We're planning to trial Bleep in some Indian schools and are very interested in 
 Bleep already supports a wide range of scales which can be microtonal. You use the ``scale`` command to make a data structure (ring) containing a scale, given a root note and a number of octaves. For example:
 
 ```
-notes = scale("raga_bhairav",C3,2)
-use_synth("fmpluck")
+notes = scale("raga_bhairav",C4,2)
+use_synth("fmbell")
 play_pattern(notes,{duration=0.25})
 ```
 

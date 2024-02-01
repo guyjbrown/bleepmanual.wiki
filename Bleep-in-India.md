@@ -29,7 +29,7 @@ scale_table["raga_marwa"] = { 1, 3, 2, 3, 2, 1 }
 scale_table["raga_yaman"] = { 2, 2, 2, 1, 2, 2, 1 }
 ```
 
-We welcome feedback on this approach and contribution of additional ideas, such as how to incorporate Aroha and Avroh forms of Ragas.
+We welcome feedback on this approach and contribution of additional ideas, such as how to incorporate the Aroha (ascending) and Avaroha (descending) motifs of a Ragas.
 
 ### Samples
 

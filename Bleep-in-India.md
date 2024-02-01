@@ -13,5 +13,47 @@ notes = scale("raga_bhairav",C4,2)
 use_synth("fmbell")
 play_pattern(notes,{duration=0.25})
 ```
-Todo - add list of scales and how to define in Lua
+
+Scales are defined by simple Lua statements and it's easy for us to add more. The definition in Lua is just a table that contains the semitone intervals between each step in the scale (these can be fractional for microtonal scales). For example, the scale used above is defined in Lua as:
+
+```
+scale_table["raga_bhairav"] = { 1, 3, 1, 2, 1, 3, 1 }
+```
+Other scales are defined as:
+
+We welcome feedback on this approach and contribution of additional ideas, such as how to incorporate Aroha and Avroh forms of Ragas, and whether we could introduce a syllabic (bol) language for specifying tabla patterns. 
+
+### Samples
+
+Bleep has inherited the table samples from Sonic Pi, listed as:
+
+tabla_ghe1
+tabla_ghe2
+tabla_ghe3
+tabla_ghe4
+tabla_ghe5
+tabla_ghe6
+tabla_ghe7
+tabla_ghe8
+tabla_ke1
+tabla_ke2
+tabla_ke3
+tabla_na
+tabla_na_o
+tabla_na_s
+tabla_re
+tabla_tas1
+tabla_tas2
+tabla_tas3
+tabla_te1
+tabla_te2
+tabla_te_m
+tabla_te_ne
+tabla_tun1
+tabla_tun2
+tabla_tun3  
+
+
+
+
 

@@ -19,9 +19,15 @@ Scales are defined by simple Lua statements and it's easy for us to add more. Th
 ```
 scale_table["raga_bhairav"] = { 1, 3, 1, 2, 1, 3, 1 }
 ```
-Other scales are defined as:
+A few other Indian scales are defined in the same way:
 
-TODO
+```
+scale_table["raga_bhairavi"] = { 1, 2, 2, 2, 1, 2, 2 }
+scale_table["raga_pahadi"] = { 2, 2, 3, 2, 3 }
+scale_table["raga_pilu"] = { 2, 1, 1, 1, 2, 1, 1, 1, 1, 1 }
+scale_table["raga_marwa"] = { 1, 3, 2, 3, 2, 1 }
+scale_table["raga_yaman"] = { 2, 2, 2, 1, 2, 2, 1 }
+```
 
 We welcome feedback on this approach and contribution of additional ideas, such as how to incorporate Aroha and Avroh forms of Ragas.
 

@@ -25,33 +25,10 @@ We welcome feedback on this approach and contribution of additional ideas, such 
 
 ### Samples
 
-Bleep has inherited the table samples from Sonic Pi, listed as:
+Bleep has inherited the table samples from Sonic Pi, which are:
 
-tabla_ghe1
-tabla_ghe2
-tabla_ghe3
-tabla_ghe4
-tabla_ghe5
-tabla_ghe6
-tabla_ghe7
-tabla_ghe8
-tabla_ke1
-tabla_ke2
-tabla_ke3
-tabla_na
-tabla_na_o
-tabla_na_s
-tabla_re
-tabla_tas1
-tabla_tas2
-tabla_tas3
-tabla_te1
-tabla_te2
-tabla_te_m
-tabla_te_ne
-tabla_tun1
-tabla_tun2
-tabla_tun3  
+tabla_ghe1, tabla_ghe2, tabla_ghe3, tabla_ghe4, tabla_ghe5, tabla_ghe6, tabla_ghe7, tabla_ghe8, tabla_ke1, tabla_ke2, tabla_ke3, tabla_na, tabla_na_o, tabla_na_s, tabla_re, tabla_tas1, tabla_tas2,
+tabla_tas3, tabla_te1, tabla_te2, tabla_te_m, tabla_te_ne, tabla_tun1, tabla_tun2, tabla_tun3  
 
 
 

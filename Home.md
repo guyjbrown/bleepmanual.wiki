@@ -8,6 +8,7 @@ Welcome to the Bleep manual. Bleep is an experimental live coding platform and i
 * [Using synths and parameters](Using-synths-and-parameters)
 * [Counting with loops](Counting-with-loops)
 * [Making decisions](making-decisions)
+* [Random numbers](random-numbers)
 * [Playing note patterns](Playing-note-patterns)
 * [Playing drum patterns](Playing-drum-patterns)
 * [Scales](scales)

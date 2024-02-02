@@ -20,7 +20,7 @@ end
 
 Did you hear anything? No, because the condition evaluates to false in this case. 
 
-We don't have to test numbers either, we could test strings too:
+We don't have to make decisions base on numbers either, we can test the value of strings too:
 
 ```
 status="go"

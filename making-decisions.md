@@ -27,4 +27,4 @@ if (status=="go")
 end
 ```
 
-🚀 Now experiment! Try setting ``value`` to different numbers and see what happens.
+🚀 Now experiment! Try writing ``if`` statements with different conditions and see what happens.

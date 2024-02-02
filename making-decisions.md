@@ -18,4 +18,11 @@ if (value>10) then
 end
 ```
 
+We don't have to test numbers either, we could test strings too:
+
+```
+status="go"
+if (status=="go")
+   sample("elec_ping")
+end
 🚀 Now experiment! Try setting ``value`` to different numbers and see what happens.

@@ -18,7 +18,7 @@ if value>10 then
 end
 ```
 
-We don't have to test numbers either, we could test strings too:
+Did you hear anything? No, because the condition evaluates to false in this case. We don't have to test numbers either, we could test strings too:
 
 ```
 status="go"

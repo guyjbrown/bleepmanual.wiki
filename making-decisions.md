@@ -2,7 +2,7 @@ We can make decisions in Bleep using the ``if`` statement. Try this:
 
 ```
 value = 2
-if (value<5) then
+if value<5 then
    sample("drum_heavy_kick")
 end
 ```
@@ -13,7 +13,7 @@ We can make comparisons using several different **operators** such as < (less th
 
 ```
 value = 4
-if (value>10) then
+if value>10 then
    sample("bass_drop_c")
 end
 ```
@@ -22,7 +22,7 @@ We don't have to test numbers either, we could test strings too:
 
 ```
 status="go"
-if (status=="go")
+if status=="go" then
    sample("elec_ping")
 end
 ```

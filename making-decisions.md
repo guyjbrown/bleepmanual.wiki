@@ -25,4 +25,6 @@ status="go"
 if (status=="go")
    sample("elec_ping")
 end
+```
+
 🚀 Now experiment! Try setting ``value`` to different numbers and see what happens.

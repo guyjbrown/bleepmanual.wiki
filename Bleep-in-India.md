@@ -52,6 +52,7 @@ We are interested in providing a syllabic (bol) language for specifying tabla pa
 
 ### Experiments with Nitin
 
+Initial experiments with bends:
 ```
 push_fx("reverb_large",{wetLevel=0.2})
 use_synth("catholicstyle")
@@ -62,6 +63,14 @@ play_pattern({C4,C4,C4,E4},{
     bend_time={1,1,0.4,0.4}})
 ```
 
+Timing for drone notes on a tanpura:
+```
+use_synth("elpiano")
+notes = ring({G3,C4,C4,C3})
+for i=1,4 do
+play_pattern(notes,{duration={1,0.6,0.8,2.3}})
+end
+```
 
 
 

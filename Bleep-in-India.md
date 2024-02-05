@@ -50,8 +50,15 @@ end
 
 We are interested in providing a syllabic (bol) language for specifying tabla patterns. Ideas are welcome. It would also be good to have a broader range of high quality tabla samples with more articulations, slides and so on.
 
-
-
+```
+push_fx("reverb_large",{wetLevel=0.2})
+use_synth("catholicstyle")
+play_pattern({C4,C4,C4,E4},{
+    duration={1,0.3,0.3,0.4}, 
+    gate={0.8,1,1,1}, 
+    bend={C4,C4,E4,D4},
+    bend_time={1,1,0.4,0.4}})
+```
 
 
 

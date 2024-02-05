@@ -50,6 +50,8 @@ end
 
 We are interested in providing a syllabic (bol) language for specifying tabla patterns. Ideas are welcome. It would also be good to have a broader range of high quality tabla samples with more articulations, slides and so on.
 
+### Experiments with Nitin
+
 ```
 push_fx("reverb_large",{wetLevel=0.2})
 use_synth("catholicstyle")

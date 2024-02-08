@@ -43,9 +43,12 @@ play_pattern(the_scale:pick(4),{
 
 ``clone(n)`` returns a new ring that contains ``n`` copies of the original ring. This is very handy for making bass lines and other melodies that consist of a repeating sequence of notes.
 ```
-three_notes = ring({D4,Fs4,A4})
+use_synth("rolandtb")
+three_notes = ring({D2,Fs3,G3})
 play_pattern(three_notes:clone(4),{
-    duration=0.25})
+    duration=0.25, 
+    gate=0.8, 
+    env_mod=0.7})
 ```
 
 #### shuffle

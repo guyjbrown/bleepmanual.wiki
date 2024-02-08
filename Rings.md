@@ -64,7 +64,7 @@ play_pattern(the_scale:shuffle(),{
 
 #### reverse
 
-``reverse()`` returns a new ring that is a time-reversed version of the original ring. Let's play an F major scale backwards, from the highest note to the lowest one:
+``reverse()`` returns a new ring that is a time-reversed version of the original ring. Let's play a scale backwards over two octaves, from the highest note to the lowest one:
 ```
 use_synth("elpiano")
 the_scale = scale("major_pentatonic",E4,2)

@@ -8,7 +8,6 @@ end
 ```
 
 You'll hear 8 notes being played which are C4, D4, E4, C4, D4, E4, C4, D4. So a ring is like an array with indexes that wrap around in a circle. If we step forwards through the array and run off the end, we start again at the beginning. Also, if we step backwards through the array and run off the beginning, we start again at the end! This is a pretty wacky, so maybe a diagram will help:
-
 ```mermaid
 graph LR;
 id1((C4))-->id2((D4));
@@ -23,7 +22,7 @@ The scale function in Bleep always returns a ring. Try this:
 notes = scale("minor_pentatonic",C4,1)
 for i=1,24 do
     play(notes[i])
-    sleep(0.2)
+    sleep(0.25)
 end
 ```
 

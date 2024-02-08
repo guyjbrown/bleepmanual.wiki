@@ -1,5 +1,3 @@
-### Rings
-
 A ring is a circular array. To understand what that means, try this example:
 ```
 notes = ring({C4,D4,E4})

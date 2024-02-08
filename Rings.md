@@ -73,7 +73,7 @@ play_pattern(the_scale:reverse(),{
 ```
 
 #### stretch
-
+WIERD BUG WITH THIS, CURRENTLY ONLY DOUBLES NOTES.
 ``stretch(n)`` returns a new ring in which each value in the original one is repeated ``n`` times. We can use this to make a fast repeating bass line, for example:
 ```
 notes = scale("harmonic_minor",D2,1):pick(3)

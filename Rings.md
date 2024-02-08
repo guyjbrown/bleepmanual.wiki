@@ -60,6 +60,7 @@ the_scale = scale("major_pentatonic",E4,1)
 play_pattern(the_scale:shuffle(),{
     duration=0.25})
 ```
+🚀 Copy this into Bleep and press the Run or Cue button several times - each time, you will get a different random sequence.
 
 #### reverse
 

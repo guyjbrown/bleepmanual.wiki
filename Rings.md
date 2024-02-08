@@ -18,20 +18,13 @@ id3((E4))-->id1((C4));
 
 ### Scales are rings
 
-Rings are really useful for representing musical scales because the notes in a scale are a repeating cycle. For example, consider the major scale starting on C3 and a variable that refers to the third note in the scale, which is E3. We can get the octave above (E4) by adding 12 to the index, or get the octave below (E2) by subtracting 12 from the index. Neat!
+Rings are really useful for representing musical scales because the notes in a scale are a repeating cycle. For this reason, the scale function in Bleep always returns a ring. Try this:
 ```
-notes = ring([C3,D3,E3,F3,G3,A3,B3])
-index = 3
-play(notes[index])
-sleep(1)
-play(notes[index+12])
-sleep(1)
-play(notes[index-12])
-```
-
-For this reason, the scale function in Bleep always returns a ring. So the first line of the program above could be written as follows:
-```
-notes = scale("major",C3,1)
+notes = scale("minor_pentatonic",C4,1)
+for i=1,24 do
+    play(notes[i])
+    sleep(0.2)
+end
 ```
 
 ### Ring functions

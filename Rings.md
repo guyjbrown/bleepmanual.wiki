@@ -10,7 +10,7 @@ end
 You'll hear 8 notes being played which are C4, D4, E4, C4, D4, E4, C4, D4. So a ring is like an array with indexes that wrap around in a circle. If we step forwards through the array and run off the end, we start again at the beginning. Also, if we step backwards through the array and run off the beginning, we start again at the end. This is a pretty wacky, so maybe a diagram will help:
 
 ```mermaid
-graph TD;
+graph LR;
 id1((C4))-->id2((D4));
 id2((D4))-->id3((E4));
 id3((E4))-->id1((C4));

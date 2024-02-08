@@ -7,7 +7,14 @@ for i=1,8 do
 end
 ```
 
-You'll hear 8 notes being played which are C4, D4, E4, C4, D4, E4, C4, D4. So a ring is like an array that is circular! When the index becomes larger than the number of elements in the ring, we just start counting back at the start. 
+You'll hear 8 notes being played which are C4, D4, E4, C4, D4, E4, C4, D4. So a ring is like an array with indexes that wrap around in a circle. If we step forwards through the array and run off the end, we start again at the beginning. Also, if we step backwards through the array and run off the beginning, we start again at the end. This is a pretty wacky, so maybe a diagram will help:
+
+```mermaid
+Graph TD;
+C4-->D4;
+D4-->E4;
+E4-->C4;
+```
 
 ### Scales are rings
 

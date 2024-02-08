@@ -55,10 +55,10 @@ play_pattern(three_notes:clone(4),{
 
 ``shuffle()`` return a new ring that contains a random permutation of the original ring; in other words the values get shuffled like a pack of cards. So maybe you want to play all five notes in the E pentatonic scale but in a random order:
 ```
-the_scale = scale("pentatonic",E4,1)
+use_synth("elpiano")
+the_scale = scale("major_pentatonic",E4,1)
 play_pattern(the_scale:shuffle(),{
-    duration=0.25}
-})
+    duration=0.25})
 ```
 
 #### reverse

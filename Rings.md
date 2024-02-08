@@ -18,7 +18,7 @@ id3((E4))-->id1((C4));
 
 ### Scales are rings
 
-Rings are really useful for representing musical scales because the notes in a scale are a repeating cycle. For this reason, the scale function in Bleep always returns a ring. Try this:
+The scale function in Bleep always returns a ring. Try this:
 ```
 notes = scale("minor_pentatonic",C4,1)
 for i=1,24 do

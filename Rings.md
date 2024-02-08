@@ -11,9 +11,9 @@ You'll hear 8 notes being played which are C4, D4, E4, C4, D4, E4, C4, D4. So a 
 
 ```mermaid
 graph TD;
-((C4))-->D4;
-D4-->E4;
-E4-->((C4));
+id1((C4))-->id2((D4));
+id2((D4))-->id3((E4));
+id3((E4))-->id1((C4));
 ```
 
 ### Scales are rings

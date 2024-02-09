@@ -32,7 +32,7 @@ Rings are powerful features of Bleep because we provide lots of  functions that 
 
 #### pick
 
-``pick(n)`` randomly selects ``n`` values from an existing ring and returns a new ring containing them. This is great for making sequences of notes that conform to a scale:
+``pick(n)`` randomly selects ``n`` values from the current ring and returns a new ring containing them. This is great for making sequences of notes that conform to a scale:
 ```
 the_scale = scale("harmonic_minor",D3,2)
 play_pattern(the_scale:pick(4),{
@@ -41,7 +41,7 @@ play_pattern(the_scale:pick(4),{
 
 #### clone
 
-``clone(n)`` returns a new ring that contains ``n`` copies of the original ring. This is very handy for making bass lines and other melodies that consist of a repeating sequence of notes.
+``clone(n)`` returns a new ring that contains ``n`` copies of the current ring. This is very handy for making bass lines and other melodies that consist of a repeating sequence of notes.
 ```
 use_synth("rolandtb")
 three_notes = ring({D2,Fs3,G3})
@@ -53,7 +53,7 @@ play_pattern(three_notes:clone(4),{
 
 #### shuffle
 
-``shuffle()`` return a new ring that contains a random permutation of the original ring; in other words the values get shuffled like a pack of cards. So maybe you want to play all of the notes in a scale but in a random order:
+``shuffle()`` return a new ring that contains a random permutation of the current ring; in other words the values get shuffled like a pack of cards. So maybe you want to play all of the notes in a scale but in a random order:
 ```
 use_synth("elpiano")
 the_scale = scale("major_pentatonic",E4,1)
@@ -64,7 +64,7 @@ play_pattern(the_scale:shuffle(),{
 
 #### reverse
 
-``reverse()`` returns a new ring that is a time-reversed version of the original ring. Let's play a scale backwards over two octaves, from the highest note to the lowest one:
+``reverse()`` returns a new ring that is a time-reversed version of the current ring. Let's play a scale backwards over two octaves, from the highest note to the lowest one:
 ```
 use_synth("elpiano")
 the_scale = scale("major_pentatonic",E4,2)
@@ -74,26 +74,39 @@ play_pattern(the_scale:reverse(),{
 
 #### stretch
 WIERD BUG WITH THIS, CURRENTLY ONLY DOUBLES NOTES.
-``stretch(n)`` returns a new ring in which each value in the original one is repeated ``n`` times. We can use this to make a fast repeating bass line, for example:
+``stretch(n)`` returns a new ring in which each value in the current one is repeated ``n`` times. We can use this to make a fast repeating bass line, for example:
 ```
 notes = scale("harmonic_minor",D2,1):pick(3)
 play_pattern(notes:stretch(8),{
     duration=0.125, gate=0.5}
 })
 ```
-Noticed that we introduced a new trick there. Since ``scale`` returns a ring, we don't need to store it in an intermediate variable; we can just apply a ring function such as ``pick`` directly. We'll look at this in more detail below. 
+Notice that we introduced a new trick there. Since ``scale`` returns a ring, we don't need to store it in an intermediate variable; we can just apply a ring function such as ``pick`` directly. We'll look at this in more detail below. 
 
 #### length
-
 This is a simple one. It returns an integer value which is the length of the ring. Sometimes it's useful to know that, particularly if you are writing your own functions that extend Bleep. 
 
-* `head(n)` - makes a new ring from the first n elements
-* `tail(n)` - makes a new ring from the last n elements
-* `slice(a,b)` - returns a new ring sliced from a to b (first element is zero)
-* `concat(r)` - concatenates the current ring with r, returns a new ring
-* `multiply(s)` - returns a new ring, each element multiplied by s
-* `add(s)` - return a new ring, each element summed with s
-* `mirror()` - returns a mirror of the ring
+#### head
+``head(n)`` makes a new ring from the first ``n`` elements of the current ring. 
+
+#### tail
+``tail(n)`` makes a new ring from the last ``n`` elements of the current ring. 
+
+#### slice
+``slice(a,b)`` make a new ring which contains the elements of the current ring with indexes from ``a`` to ``b``. In Bleep, the first index of a ring or an array is 1 (not 0, as it is in many programming languages).
+
+#### concat
+``concat(r)`` concatenates (joins) the current ring with the ring ``r``, and returns a new ring.
+
+#### multiply
+``multiply(s)`` returns a new ring which contains each value of the current ring multiplied by a scalar value ``s``.
+
+#### add
+``add(s)`` returns a new ring which contains each value of the current ring summed with the scalar value ``s``.
+
+#### mirror
+``mirror()`` returns a new ring that is a time-reversed (mirrored) version of the current ring.
+
 * `reflect()` - returns a mirror with the duplicate middle element removed
 * `sort()` - return a sorted ring
 * **NEW!** `alternate(n)` - make alternating intervals by duplicating each value and adding a constant

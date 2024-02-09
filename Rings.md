@@ -85,25 +85,19 @@ Notice that we introduced a new trick there. Since ``scale`` returns a ring, we 
 
 | name          | returns | 
 | ----------    | ------------- |
-| length()      | The length of the ring (an integer value) |
-| head(n)       | The first ``n`` elements of the ring |
-| tail(n)       | The last ``n`` elements of the ring |
-| slice(a,b)    | The elements of the ring with indexes between ``a`` and ``b`` inclusive. Note that the first index of a ring is 1 (not 0 as in many other programming languages) |
+| ``length()``      | The length of the ring (an integer value) |
+| ``head(n)``       | The first ``n`` elements of the ring |
+| ``tail(n)``       | The last ``n`` elements of the ring |
+| ``slice(a,b)``    | The elements of the ring with indexes between ``a`` and ``b`` inclusive. Note that the first index of a ring is 1 (not 0 as in many other programming languages) |
+| ``concat(r)`` | Concatenates (joins) the current ring with the ring ``r`` |
+| ``multiply(s)`` | Multiplies each value of the ring by a scalar value ``s`` |
+| ``add(s)`` | Adds the scalar value ``s`` to each value in the ring |
+| `` mirror()`` | Return a time-reversed (mirrored) copy of the current ring |
+| ``reflect()`` | Similar to mirror, but removes the duplicate middle element |
+| ``sort()`` | Return a copy of the ring in which its values are in numerically increasing sorted order |
 
-#### concat
-``concat(r)`` concatenates (joins) the current ring with the ring ``r``, and returns a new ring.
 
-#### multiply
-``multiply(s)`` returns a new ring which contains each value of the current ring multiplied by a scalar value ``s``.
 
-#### add
-``add(s)`` returns a new ring which contains each value of the current ring summed with the scalar value ``s``.
-
-#### mirror
-``mirror()`` returns a new ring that is a time-reversed (mirrored) version of the current ring.
-
-* `reflect()` - returns a mirror with the duplicate middle element removed
-* `sort()` - return a sorted ring
 * **NEW!** `alternate(n)` - make alternating intervals by duplicating each value and adding a constant
 * **NEW!** `merge(n)` - merge (intercalate) the values of two rings
 * **NEW!** `quantize(n)` - quantise values in the ring to nearest n 

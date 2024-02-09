@@ -86,9 +86,7 @@ Notice that we introduced a new trick there. Since ``scale`` returns a ring, we 
 
 | ---------- | ------------- |
 | name | description |
-| ---------- | ------------- |
 | length() | Returns the length of the ring (an integer value)
-| ---------- | ------------- |
 
 
 #### head

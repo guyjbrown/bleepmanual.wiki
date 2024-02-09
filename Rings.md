@@ -83,7 +83,7 @@ Notice that we introduced a new trick there. Since ``scale`` returns a ring, we 
 
 #### Full list of ring functions
 
-| name          | returns | 
+| function name          | what it returns | 
 | :----------    | :------------- |
 | ``length()``      | The length of the ring (an integer value) |
 | ``head(n)``       | The first ``n`` elements of the ring |

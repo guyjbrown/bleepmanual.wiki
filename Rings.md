@@ -84,10 +84,9 @@ Notice that we introduced a new trick there. Since ``scale`` returns a ring, we 
 
 #### Full list of ring functions
 
-| ---------- | ------------- |
-| name | description |
-| length() | Returns the length of the ring (an integer value)
-
+| name          | description |
+| ----------    | ------------- |
+| length()      | Returns the length of the ring (an integer value)
 
 #### head
 ``head(n)`` makes a new ring from the first ``n`` elements of the current ring. 

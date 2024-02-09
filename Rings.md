@@ -72,7 +72,6 @@ play_pattern(the_scale:reverse(),{
 ```
 
 #### stretch
-WIERD BUG WITH THIS, CURRENTLY ONLY DOUBLES NOTES.
 ``stretch(n)`` returns a new ring in which each value in the current one is repeated ``n`` times. We can use this to make a fast repeating bass line, for example:
 ```
 notes = scale("harmonic_minor",D2,1):pick(3)
@@ -84,18 +83,12 @@ Notice that we introduced a new trick there. Since ``scale`` returns a ring, we 
 
 #### Full list of ring functions
 
-| name          | description |
+| name          | returns | 
 | ----------    | ------------- |
-| length()      | Returns the length of the ring (an integer value)
-
-#### head
-``head(n)`` makes a new ring from the first ``n`` elements of the current ring. 
-
-#### tail
-``tail(n)`` makes a new ring from the last ``n`` elements of the current ring. 
-
-#### slice
-``slice(a,b)`` make a new ring which contains the elements of the current ring with indexes from ``a`` to ``b``. In Bleep, the first index of a ring or an array is 1 (not 0, as it is in many programming languages).
+| length()      | The length of the ring (an integer value) |
+| head(n)       | The first ``n`` elements of the ring |
+| tail(n)       | The last ``n`` elements of the ring |
+| slice(a,b)    | The elements of the ring with indexes between ``a`` and ``b`` inclusive. Note that the first index of a ring is 1 (not 0 as in many other programming languages) |
 
 #### concat
 ``concat(r)`` concatenates (joins) the current ring with the ring ``r``, and returns a new ring.

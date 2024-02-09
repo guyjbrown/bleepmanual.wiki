@@ -28,7 +28,7 @@ end
 
 ### Ring functions
 
-Rings are powerful features of Bleep because we provide lots of  functions that you can use to chop them up, squish them, mix them together, sort them and do all sorts of other amazing stuff. These functions provide some great ways to experiment with melodies and rhythms. 
+Rings are powerful features of Bleep because we provide lots of  functions that you can use to chop them up, squish them, mix them together, sort them and do all sorts of other amazing stuff. These functions provide some great ways to experiment with melodies and rhythms. The following sections give examples of some commonly used ones:
 
 #### pick
 
@@ -60,7 +60,6 @@ the_scale = scale("major_pentatonic",E4,1)
 play_pattern(the_scale:shuffle(),{
     duration=0.25})
 ```
-🚀 Experiment! Copy this into Bleep and press the Run or Cue button several times - each time, you will get a different random sequence.
 
 #### reverse
 
@@ -83,8 +82,14 @@ play_pattern(notes:stretch(8),{
 ```
 Notice that we introduced a new trick there. Since ``scale`` returns a ring, we don't need to store it in an intermediate variable; we can just apply a ring function such as ``pick`` directly. We'll look at this in more detail below. 
 
-#### length
-This is a simple one. It returns an integer value which is the length of the ring. Sometimes it's useful to know that, particularly if you are writing your own functions that extend Bleep. 
+#### Full list of ring functions
+
+| ---------- | ------------- |
+| name | description |
+| ---------- | ------------- |
+| length() | Returns the length of the ring (an integer value)
+| ---------- | ------------- |
+
 
 #### head
 ``head(n)`` makes a new ring from the first ``n`` elements of the current ring. 

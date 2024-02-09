@@ -95,12 +95,9 @@ Notice that we introduced a new trick there. Since ``scale`` returns a ring, we 
 | `` mirror()`` | Return a time-reversed (mirrored) copy of the current ring |
 | ``reflect()`` | Similar to mirror, but removes the duplicate middle element |
 | ``sort()`` | Return a copy of the ring in which its values are in numerically increasing sorted order |
-
-
-
-* **NEW!** `alternate(n)` - make alternating intervals by duplicating each value and adding a constant
-* **NEW!** `merge(n)` - merge (intercalate) the values of two rings
-* **NEW!** `quantize(n)` - quantise values in the ring to nearest n 
-* **NEW!** `const_ring(n,v)` - make a Ring of size n with constant value v
-* **NEW!** `rand_ring(n,min,max)` - make a Ring of n random values between min and max
-* **NEW!** `range_ring(n,min,max)` - make a range of n values between min and max
+| ``alternate(c)`` | Make alternating intervals by duplicating each value of the ring and adding a constant ``c`` |
+| ``merge(r)`` | Merge (intercalate) the current ring with another ring ``r`` |
+| ``quantize(n)`` | Quantise values in the ring to the nearest ``n`` |
+| ``const_ring(n,v)`` | Make a Ring of size ``n`` with constant value ``v`` |
+| ``rand_ring(n,min,max)`` | Make a Ring of ``n`` random values between min and max |
+| ``range_ring(n,min,max)`` | Make a range of ``n`` values ranging between min and max |

@@ -85,6 +85,8 @@ Notice that we introduced a new trick there. Since ``scale`` returns a ring, we 
 
 | function          | what it returns | 
 | :----------    | :------------- |
+| ``pick(n)``  | Pick ``n`` values from a ring |
+| ``shuffle()`` | Make a copy of the ring in which the values are randomly shuffled |
 | ``length()``      | The length of the ring (an integer value) |
 | ``head(n)``       | The first ``n`` elements of the ring |
 | ``tail(n)``       | The last ``n`` elements of the ring |

@@ -47,7 +47,7 @@ end
 
 hats
 ```
-push_reverb("reverb_small")
+push_fx("reverb_small",{wetLevel=0.4})
 for i=1,16 do
 drum_pattern("xxxxxxxx",{
     duration=0.25,

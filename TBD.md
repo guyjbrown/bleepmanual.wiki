@@ -18,7 +18,6 @@ push_fx("mono_delay",{delay=0.75,wetLevel=0.3})
 push_fx("reverb_large",{wetLevel=0.1})
 for k=1,4 do
 for i=1,4 do
-play(D2,{level=0.1,duration=0.5,cutoff=800})
 sleep(0.25)
 play(D3,{level=0.4,duration=0.75})
 sleep(2)

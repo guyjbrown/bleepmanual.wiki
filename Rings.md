@@ -85,8 +85,11 @@ Notice that we introduced a new trick there. Since ``scale`` returns a ring, we 
 
 | function          | what it returns | 
 | :----------    | :------------- |
-| ``pick(n)``  | Pick ``n`` values from a ring |
-| ``shuffle()`` | Make a copy of the ring in which the values are randomly shuffled |
+| ``pick(n)``  | A ring containing ``n`` randomly selected values from the ring |
+| ``shuffle()`` | A copy of the ring in which the values are randomly shuffled |
+| ``clone(n)`` | A ring consisting of ``n`` adjacent copies of the ring |
+| ``reverse()`` | A time-reverse copy of the ring |
+| ``stretch(n)`` | A new ring in which each value is repeated ``n`` times |
 | ``length()``      | The length of the ring (an integer value) |
 | ``head(n)``       | The first ``n`` elements of the ring |
 | ``tail(n)``       | The last ``n`` elements of the ring |

@@ -47,8 +47,11 @@ end
 
 hats
 ```
+push_reverb("reverb_small")
+for i=1,16 do
 drum_pattern("xxxxxxxx",{
     duration=0.25,
     x="bishi_closed_hat",
-    level={0.7,0.1,0.3,0.1,0.3,0.1,0.6,0.6}})
+    level={0.7,0.1,0.6,0.6,0.3,0.1,0.3,0.1}})
+    end
 ```

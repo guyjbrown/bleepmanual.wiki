@@ -45,3 +45,10 @@ end
 end
 ```
 
+hats
+```
+drum_pattern("xxxxxxxx",{
+    duration=0.25,
+    x="bishi_closed_hat",
+    level={0.7,0.1,0.3,0.1,0.3,0.1,0.6,0.6}})
+```

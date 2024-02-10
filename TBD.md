@@ -1,3 +1,5 @@
+Drums
+```
 for k=1,4 do
 for i=1,8 do
 drum_pattern("B-xx Bxxx B-x- Bx--",{
@@ -8,7 +10,9 @@ drum_pattern("B-xx Bxxx B-x- Bx--",{
 })
 end
 end
-
+```
+Synth bass
+```
 use_synth("sweepbass")
 push_fx("mono_delay",{delay=0.75,wetLevel=0.4})
 push_fx("reverb_large",{wetLevel=0.1})
@@ -26,4 +30,5 @@ sleep(2)
 play(F2,{level=0.3,duration=0.6})
 sleep(1.75)
 end
+```
 

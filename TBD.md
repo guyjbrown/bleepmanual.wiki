@@ -31,3 +31,14 @@ end
 end
 ```
 
+```
+use_synth("highnoise")
+cut = rand_ring(16,4000,7000):sort():reverse()
+for i=1,16 do
+play(C4, {
+    level=0.1*math.random(0,5)/5,
+duration=0.1, 
+cutoff=cut[i]})
+sleep(0.25)
+end
+```

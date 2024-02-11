@@ -64,3 +64,15 @@ use_synth("voxhumana")
 push_fx("reverb_large",{wetLevel=0.3})
 play(D6,{duration=1,release=1,level=0.1,volume=0.2})
 ```
+
+random atmospherics
+```
+use_synth("submarine")
+push_fx("reverb_massive",{wetLevel=0.3})
+notes = ring({G4,D6,D4})
+for i=1,8 do
+notes = notes:shuffle()
+play(notes[1],{duration=1,release=2,attack=0.5,level=0.3,volume=0.5})
+sleep(8)
+end
+```

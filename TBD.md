@@ -4,7 +4,7 @@ for k=1,4 do
 for i=1,8 do
 drum_pattern("B-xx Bxxx B-x- Bx--",{
     duration=0.25,
-    level={0.5,0.4,0.4,0.4},
+    level={0.5,0.4},
     B="bd_sone",
     x="bishi_bass_drum"
 })

@@ -33,6 +33,8 @@ end
 
 ```
 use_synth("highnoise")
+push_fx("auto_pan",{rate=0.1,wetLevel=1,dryLevel=0})
+push_fx("reverb_large")
 for k=1,8 do
 cut = rand_ring(16,6000,12000):sort():reverse()
 for i=1,16 do

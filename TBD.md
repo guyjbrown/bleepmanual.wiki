@@ -58,3 +58,9 @@ drum_pattern("xxxxxxxx",{
     level={0.7,0.1,0.6,0.6,0.3,0.1,0.3,0.1}})
     end
 ```
+string
+```
+use_synth("voxhumana")
+push_fx("reverb_large",{wetLevel=0.3})
+play(D6,{duration=1,release=1,level=0.1,volume=0.2})
+```

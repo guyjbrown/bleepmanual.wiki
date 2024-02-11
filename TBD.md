@@ -34,13 +34,14 @@ end
 ```
 use_synth("highnoise")
 for k=1,8 do
-cut = rand_ring(16,6000,8000):sort():reverse()
+cut = rand_ring(16,6000,12000):sort():reverse()
 for i=1,16 do
 play(C4, {
-    level=0.05*math.random(1,5)/5,
-duration=0.1, 
+    level=0.03,
+    volume=0.1,
+duration=1, 
 cutoff=cut[i]})
-sleep(0.25)
+sleep(1)
 end
 end
 ```

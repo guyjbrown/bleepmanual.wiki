@@ -46,7 +46,7 @@ Now the statement after the word ``else`` are executed if the test evaluates to 
 
 🚀 Try changing ``status`` to different values and see what happens. 
 
-Finally, in each part of the ``if`` statement we can actually have a **sequence** of statements. So we could decide between playing two sequences of sounds, not just one. Next we'll see how we can use this approach to make "generative" music by writing an algorithm to decide which sounds get played when:
+Finally, in each part of the ``if`` statement we can actually have a **sequence** of statements. So we could decide between playing two sequences of sounds, not just single sounds.
 
 ```
 status="go"
@@ -60,4 +60,3 @@ else
     sample("bd_sone")
 end
 ```
-

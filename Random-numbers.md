@@ -27,7 +27,7 @@ for i=1,8 do
 end
 ```
 
-Using an ``if`` statement to make a decision based on a random number is a powerful way of generating music. Also, we can put an ``if`` statement inside a loop to do this repeatedly (we say that the ``if`` is nested inside a loop). Try this:
+Using random numbers gets even more interesting when we make random decisions repeatedly. We did that in the example above by generating a random pitch inside the loop, but we can put an ``if`` statement inside a loop (we say that the ``if`` is nested inside a loop). Try this:
 
 ```
 for i=1,16 do

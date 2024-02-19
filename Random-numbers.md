@@ -31,7 +31,7 @@ Using random numbers gets even more interesting when we make random decisions re
 
 ```
 for i=1,16 do
-    if (math.random()<0.8) then
+    if (math.random()<0.7) then
         sample("guit_e_fifths")
         sleep(1)
     else
@@ -41,6 +41,6 @@ for i=1,16 do
 end
 ```
 
-In this example, about 80% of the time around the loop we will play the E chord and sleep for 1; and about 20% of the time we will play the Em9 chord and sleep for a shorter time of 0.5.
+In this example, about 70% of the time around the loop we will play the E chord and sleep for 1; and about 30% of the time we will play the Em9 chord and sleep for a shorter time of 0.5.
 
-🚀 Try making more complex sequence using random decisions and different samples. 
+🚀 Try making a your own music using random decisions and different samples. 

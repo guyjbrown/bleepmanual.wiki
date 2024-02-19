@@ -20,7 +20,7 @@ end
 
 Did you hear anything? No, because the condition evaluates to false in this case. 
 
-We don't have to make decisions base on numbers either, we can test the value of strings too:
+We don't have to make decisions base on numbers, we can test the value of strings too:
 
 ```
 status="go"
@@ -46,7 +46,7 @@ Now the statement after the word ``else`` are executed if the test evaluates to 
 
 🚀 Try changing ``status`` to different values and see what happens. 
 
-Finally, in each part of the ``if`` statement we can actually have a **sequence** of statements. So we could decide between playing two sequences of sounds, not just one. Later we'll see how we can use this approach to make "generative" music by writing an algorithm to decide which sounds get played when:
+Finally, in each part of the ``if`` statement we can actually have a **sequence** of statements. So we could decide between playing two sequences of sounds, not just one. Next we'll see how we can use this approach to make "generative" music by writing an algorithm to decide which sounds get played when:
 
 status="go"
 if status=="go" then

@@ -40,3 +40,7 @@ for i=1,16 do
     end
 end
 ```
+
+In this example, about 80% of the time around the loop we will play the E chord and sleep for 1; and about 20% of the time we will play the Em9 chord and sleep for a shorter time of 0.5.
+
+🚀 Try making more complex sequence using random decisions and different samples. 

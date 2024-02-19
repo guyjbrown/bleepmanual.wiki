@@ -18,3 +18,5 @@ for i=1,8 do
     sleep(0.25)
 end
 ```
+
+Here the notation ``notes[i]`` means "the ith note". Since ``i`` counts up from 1 to 8 in the loop, we play the 1st note, then the 2nd note and so on. 

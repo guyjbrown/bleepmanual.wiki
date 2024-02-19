@@ -30,3 +30,18 @@ end
 ```
 
 🚀 Now experiment! Try writing ``if`` statements with different conditions and see what happens.
+
+Finally, we can use ``if-else`` to decide between two options. Let's modify the previous example so that we play one sound or another, depending on the value of the variable ``status``:
+
+```
+status="stop"
+if status=="go" then
+sample("elec_ping")
+else
+sample("elec_flip")
+end
+```
+
+Now the statement (or sequence of statements) after the word ``else`` are executed if the test evaluates to false. So if ``status`` is "go" we make a "ping" sound, otherwise we make a "flip" sound.
+
+🚀 Try changing ``status`` to different values and see what happens. Also, you could try adding more statements after each ``sample`` statement to sleep for a while and then play a second sample.

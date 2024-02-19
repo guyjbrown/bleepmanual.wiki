@@ -7,3 +7,14 @@ To specify from notes from a scale, we need to give the name of the scale, the r
 ```
 notes = scale("harmonic_minor",D3,2)
 ```
+
+We can play the notes in the scale using a loop:
+
+```
+use_synth("pluck")
+notes = scale("harmonic_minor",D3,2)
+for i=1, 8 do
+    play(notes[i])
+    sleep(0.25)
+end
+```

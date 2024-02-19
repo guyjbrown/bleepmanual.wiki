@@ -1,9 +1,27 @@
-Using random numbers is a great way to generate music. Here is a simple example that plays a random sequence of notes:
+Using random numbers is a great way to generate music. We can use a function called ``math.random`` to do this. Here is a version of the example from the last tutorial which now uses a random number to decide what to play:
+
+```
+if math.random()>0.5 then
+    sample("elec_ping")
+    sleep(0.25)
+    sample("bd_tek")
+else
+    sample("elec_flip")
+    sleep(0.25)
+    sample("bd_sone")
+end
+```
+
+The ``math.random()`` function generates a random number between 0 and 1. So if we test for it being greater than 0.5, it's like flipping a coin. About half the time it will be greater than 0.5, and about half the time it will be less than or equal to 0.5. 
+
+🚀 Run the code above ten times. How many "pings" did you get? How many "flips did" you get?
+
+There is another version of the ``math.random`` function that takes two parameters. If you give it two whole (integer) numbers it will generate a random number between them. Here is a simple example that plays a random sequence of notes:
 
 ```
 use_synth("pluck")
 for i=1,8 do
-    pitch = math.random(C3,C4)
+    pitch = math.random(60,72)
     play(pitch) 
     sleep(0.25)
 end

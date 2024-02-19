@@ -27,6 +27,8 @@ for i=1,8 do
 end
 ```
 
+🚀 Change the code above to use note names rather than numbers, for example ``math.random(C3,C4)``
+
 Using random numbers gets even more interesting when we make random decisions repeatedly. We did that in the example above by generating a random pitch inside the loop, but we can put an ``if`` statement inside a loop (we say that the ``if`` is **nested** inside a loop). Try this:
 
 ```

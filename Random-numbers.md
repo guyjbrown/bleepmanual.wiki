@@ -14,7 +14,7 @@ end
 
 The ``math.random()`` function generates a random number between 0 and 1. So if we test for it being greater than 0.5, it's like flipping a coin. About half the time it will be greater than 0.5, and about half the time it will be less than or equal to 0.5. 
 
-🚀 Run the code above ten times. How many "pings" did you get? How many "flips did" you get?
+🚀 Run the code above ten times. How many "pings" did you get? How many "flips" did you get?
 
 There is another version of the ``math.random`` function that takes two parameters. If you give it two whole (integer) numbers it will generate a random number between them. Here is a simple example that plays a random sequence of notes:
 

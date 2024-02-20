@@ -2,7 +2,7 @@ Typical base line:
 
 ```
 use_synth("rolandtb")
-tim = 0.18
+tim = 0.12
 push_fx("overdrive",{postGain=0.5})
 push_fx("stereo_delay", {wetLevel=0.1,feedback=0.2,leftDelay=2 * tim,rightDelay=4 * tim})
 push_fx("reverb_medium")

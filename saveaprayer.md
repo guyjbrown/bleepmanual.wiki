@@ -45,7 +45,7 @@ duran_duran = duran:merge(pedal)
 for i = 1, 2 do
     duran_duran:map(function (n)
     play(n, {duration=0.12,level=1})
-    sleep(0.125)
+    sleep(0.25)
     end)
 end
 ```

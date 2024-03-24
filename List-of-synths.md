@@ -12,6 +12,7 @@
 * [randomblips](randomblips)
 * [rolandtb](rolandtb)
 * [saveaprayer](saveaprayer)
+* [subbass](subbass)
 * [softlead](softlead)
 * [submarine](submarine)
 * [supersaw](supersaw)

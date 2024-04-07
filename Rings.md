@@ -82,10 +82,11 @@ play_pattern(the_scale:reverse(),{
 ``stretch(n)`` returns a new ring in which each value in the current one is repeated ``n`` times. We can use this to make a fast repeating bass line, for example:
 ```
 use_bpm(80)
-notes = scale("harmonic_minor",D2,1):pick(3)
-play_pattern(notes:stretch(8),{
-    duration=0.125, gate=0.5}
-})
+notes = scale("harmonic_minor", D2, 1):pick(3)
+play_pattern(notes:stretch(8), {
+    duration=0.125, 
+    level=0.8,
+    gate=0.5})
 ```
 Notice that we introduced a new trick there. Since ``scale`` returns a ring, we don't need to store it in an intermediate variable; we can just apply a ring function such as ``pick`` directly. We'll look at this in more detail below. 
 

@@ -61,3 +61,4 @@ else
     sample("bd_sone")
 end
 ```
+**Next**: [Random numbers](random-numbers)

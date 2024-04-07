@@ -36,6 +36,7 @@ Rings are powerful features of Bleep because we provide lots of  functions that 
 
 ``pick(n)`` randomly selects ``n`` values from the current ring and returns a new ring containing them. This is great for making sequences of notes that conform to a scale:
 ```
+use_bpm(80)
 the_scale = scale("harmonic_minor",D3,2)
 play_pattern(the_scale:pick(4),{
     duration=0.25,
@@ -46,6 +47,7 @@ play_pattern(the_scale:pick(4),{
 
 ``clone(n)`` returns a new ring that contains ``n`` copies of the current ring. This is very handy for making bass lines and other melodies that consist of a repeating sequence of notes.
 ```
+use_bpm(80)
 use_synth("rolandtb")
 three_notes = ring({D2,Fs3,G3})
 play_pattern(three_notes:clone(4),{
@@ -58,6 +60,7 @@ play_pattern(three_notes:clone(4),{
 
 ``shuffle()`` return a new ring that contains a random permutation of the current ring; in other words the values get shuffled like a pack of cards. So maybe you want to play all of the notes in a scale but in a random order:
 ```
+use_bpm(80)
 use_synth("elpiano")
 the_scale = scale("major_pentatonic",E4,1)
 play_pattern(the_scale:shuffle(),{
@@ -68,6 +71,7 @@ play_pattern(the_scale:shuffle(),{
 
 ``reverse()`` returns a new ring that is a time-reversed version of the current ring. Let's play a scale backwards over two octaves, from the highest note to the lowest one:
 ```
+use_bpm(80)
 use_synth("elpiano")
 the_scale = scale("major_pentatonic",E4,2)
 play_pattern(the_scale:reverse(),{
@@ -77,6 +81,7 @@ play_pattern(the_scale:reverse(),{
 #### stretch
 ``stretch(n)`` returns a new ring in which each value in the current one is repeated ``n`` times. We can use this to make a fast repeating bass line, for example:
 ```
+use_bpm(80)
 notes = scale("harmonic_minor",D2,1):pick(3)
 play_pattern(notes:stretch(8),{
     duration=0.125, gate=0.5}

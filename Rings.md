@@ -1,8 +1,9 @@
 A ring is a circular array. To understand what that means, try this example:
 ```
+use_bpm(80)
 notes = ring({C4,D4,E4})
 for i=1,8 do
-    play(notes[i])
+    play(notes[i],{level=0.8})
     sleep(0.25)
 end
 ```

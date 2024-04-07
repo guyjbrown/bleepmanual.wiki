@@ -1,6 +1,7 @@
 An example of the use of microtonal scales. The modulus operator (%) is used to make the lower line play on every third note of the upper line. An interesting polyrhythm is the result.
 
 ```
+use_bpm(100)
 use_synth("fmbell")
 push_fx("stereo_delay",{wetLevel=0.1,leftDelay=0.4,rightDelay=0.6})
 push_fx("plate_large",{wetLevel=0.2})

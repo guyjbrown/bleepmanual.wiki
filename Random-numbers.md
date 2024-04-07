@@ -19,6 +19,7 @@ The ``math.random()`` function generates a random number between 0 and 1. So if 
 There is another version of the ``math.random`` function that takes two parameters. If you give it two whole (integer) numbers it will generate a random number between them. Here is a simple example that plays a random sequence of notes:
 
 ```
+use_bpm(100)
 use_synth("pluck")
 for i=1,8 do
     pitch = math.random(60,72)
@@ -32,6 +33,7 @@ end
 Using random numbers gets even more interesting when we make random decisions repeatedly. We did that in the example above by generating a random pitch inside the loop, but we can put an ``if`` statement inside a loop (we say that the ``if`` is **nested** inside a loop). Try this:
 
 ```
+use_bpm(100)
 for i=1,16 do
     if (math.random()<0.7) then
         sample("guit_e_fifths")

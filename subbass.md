@@ -7,14 +7,14 @@ Author: Guy J Brown
 
 | parameter | minimum | maximum | default | description |
 | --------- | ------- | ------- | ------- | ----------- |
-| ```cutoff``` | 100 | 5000 | 1000 | Filter cutoff in Hz |
+| ```cutoff``` | 100 | 5000 | 200 | Filter cutoff in Hz |
 | ```resonance``` | 0 | 25 | 0 | Filter resonance |
-| ```sin_level``` | 0 | 1 | 0.1 | Level of sin oscillator |
-| ```tri_level``` | 0 | 1 | 1 | Level of triangle oscillator |
-| ```saw_level``` | 0 | 1 | 0 | Level of saw oscillator |
+| ```sin_level``` | 0 | 1 | 0.8 | Level of sin oscillator |
+| ```tri_level``` | 0 | 1 | 0 | Level of triangle oscillator |
+| ```saw_level``` | 0 | 1 | 0.1 | Level of saw oscillator |
 | ```volume``` | 0 | 1 | 0.8 | Overall volume |
-| ```tracking``` | 0 | 1 | 0 | Pitch tracking of filter cutoff. When tracking is 0 the filter cutoff is set to the given cutoff value. When tracking is 1 the filter cutoff tracks the pitch of the note. |
-| ```attack``` | 0 | 5 | 0.01 | Envelope attack time in seconds |
+| ```tracking``` | 0 | 1 | 0 | Pitch tracking of filter cutoff. When tracking is 0 the filter cutoff is set to the given cutoff value. When tracking is 1 the filter cutoff tracks the pitch of the note.  |
+| ```attack``` | 0 | 5 | 0.05 | Envelope attack time in seconds |
 | ```decay``` | 0 | 5 | 0.5 | Envelope decay time in seconds |
 | ```sustain``` | 0 | 1 | 0.9 | Envelope sustain level |
 | ```release``` | 0 | 5 | 0.1 | Envelope release time in seconds |

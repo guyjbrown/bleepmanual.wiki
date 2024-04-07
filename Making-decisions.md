@@ -49,7 +49,7 @@ Now the statement after the word ``else`` are executed if the test evaluates to 
 Finally, in each part of the ``if`` statement we can actually have a **sequence** of statements. So we could decide between playing two sequences of sounds, not just single sounds.
 
 ```
-set_bpm(100)
+use_bpm(100)
 status="go"
 if status=="go" then
     sample("elec_ping")

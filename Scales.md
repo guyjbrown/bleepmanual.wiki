@@ -11,6 +11,7 @@ notes = scale("harmonic_minor",D3,1)
 We can play the notes in the scale using a loop:
 
 ```
+use_bpm(100)
 use_synth("pluck")
 notes = scale("harmonic_minor",D3,2)
 for i=1,8 do

@@ -1,6 +1,7 @@
 Typical base line:
 
 ```
+use_bpm(120)
 use_synth("rolandtb")
 tim = 0.12
 push_fx("overdrive",{postGain=0.5})

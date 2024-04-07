@@ -38,3 +38,14 @@ graph TD;
 use_synth("subbass")
 play(C2, {duration=1,level=0.8,cutoff=300})
 ```
+
+```
+use_synth("subbass")
+use_bpm(125)
+for i = 1, 4 do
+  sample("bd_sone", {level=0.7})
+  sleep(0.25)
+  play(C2, {duration=0.5,attack=0.2,release=0.1,level=0.5,cutoff=300})
+  sleep(0.75)
+end
+```

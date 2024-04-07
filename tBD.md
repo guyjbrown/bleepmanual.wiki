@@ -6,6 +6,13 @@ This has been implemented for you. See the instructions [here](subbass).
 
 ## Euclidean rhythms
 
+The function `euclidean` makes a string of the form "x-xx-x-" which can be used with the `drum_pattern` function. It takes three parameters, in order:
+* the number of hits (x's) in the sequence
+* the number of steps in the sequence
+* the phase offset (where the sequence starts)
+
+For example try putting the following two code snippets into different boxes and pressing cue on each one; you should get a 2-against-3 rhythm going. 
+
 ```
 use_bpm(125)
 seq = euclidean(4, 16, 0)

@@ -1,10 +1,10 @@
-Typical base line:
+Example of how to make an acid base line:
 
 ```
 use_bpm(120)
 use_synth("rolandtb")
-tim = 0.12
-push_fx("overdrive",{postGain=0.5})
+tim = 0.25
+push_fx("overdrive", {postGain=0.5})
 push_fx("stereo_delay", {wetLevel=0.1,feedback=0.2,leftDelay=2 * tim,rightDelay=4 * tim})
 push_fx("reverb_medium")
 notes = {C3,Cs3,C3,C3,C3,C3,C4,C4,C3,C3,C3,C3,C3,Ds3,Cs3,C3}
@@ -23,5 +23,4 @@ for i = 1, 4 do
     volume=0.4,
     cutoff=the_cutoff})
   the_cutoff = the_cutoff + 1000
-end
-```
+end```

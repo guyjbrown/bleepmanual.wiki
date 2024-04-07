@@ -6,7 +6,7 @@ Very often, we want to repeat part of a Bleep program a number of times; for exa
 use_bpm(100)
 use_synth("rolandtb")
 for i=1,4 do
-   play(C4,{duration=0.2})
+   play(C4,{duration=0.15})
    sleep(0.25)
 end
 ```

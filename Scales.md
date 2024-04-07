@@ -15,7 +15,7 @@ use_bpm(100)
 use_synth("pluck")
 notes = scale("harmonic_minor",D3,2)
 for i=1,8 do
-    play(notes[i])
+    play(notes[i],{level=0.8})
     sleep(0.25)
 end
 ```

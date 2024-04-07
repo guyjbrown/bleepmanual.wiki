@@ -8,7 +8,7 @@ This has been implemented for you. See the instructions [here](subbass).
 
 ```
 use_bpm(125)
-seq = euclidean_pattern(4, 16, 0)
+seq = euclidean(4, 16, 0)
 for i = 1, 4 do
   drum_pattern(seq, {
     x="hat_gnu",
@@ -18,7 +18,7 @@ end
 
 ```
 use_bpm(125)
-seq = euclidean_pattern(6, 16, 0)
+seq = euclidean(6, 16, 0)
 for i = 1, 4 do
   drum_pattern(seq, {
     x="hat_snap",

@@ -39,5 +39,5 @@ At the moment there is no ability to upload your own samples. We will set up a g
 
 # saving your work
 
-Currently there isn't the ability to save files - that will come shortly. As a workaround you can copy-and-paste from the bleep interface into a text editor. Note that at the moment if you reload the web site, your work will not be stored and recalled ...
+Currently there isn't the ability to save files - that will come shortly. As a workaround you can copy-and-paste from the bleep interface into a text editor. At the moment, reloading the web site causes your work to be lost.
 

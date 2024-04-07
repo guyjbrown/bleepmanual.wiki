@@ -23,7 +23,7 @@ We can use the loop control variable inside the loop to make a sequence of chang
 use_bpm(100)
 use_synth("fmbell")
 for note=60,72 do
-   play(note,{duration=0.2})
+   play(note,{duration=0.2,level=0.8})
    sleep(0.25)
 end
 ```
@@ -33,7 +33,7 @@ This should play a sequence of notes covering one octave (it's actually a **chro
 use_bpm(100)
 use_synth("fmbell")
 for note=72,60,-1 do
-   play(note,{duration=0.2})
+   play(note,{duration=0.2,level=0.8})
    sleep(0.25)
 end
 ```

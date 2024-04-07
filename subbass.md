@@ -32,4 +32,9 @@ graph TD;
    vca_id("VCA:vca")-->audio_id("audio");
    env_id[/"ADSR:env"\]-.->vca_id("VCA:vca");
 ```
-### Examples
+### Example
+
+```
+use_synth("subbass")
+play(C2, {duration=1,level=0.8,cutoff=300})
+```

@@ -48,3 +48,5 @@ end
 In this example, about 70% of the time around the loop we will play the E chord and sleep for 1; and about 30% of the time we will play the Em9 chord and sleep for a shorter time of 0.5.
 
 🚀 Try making a your own music using random decisions and different samples. 
+
+**Next**: [Scales](scales)

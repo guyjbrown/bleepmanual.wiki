@@ -115,3 +115,6 @@ Notice that we introduced a new trick there. Since ``scale`` returns a ring, we 
 | ``const_ring(n,v)`` | Make a Ring of size ``n`` with constant value ``v`` |
 | ``rand_ring(n,min,max)`` | Make a Ring of ``n`` random values between min and max |
 | ``range_ring(n,min,max)`` | Make a range of ``n`` values ranging between min and max |
+
+**Next**: [Playing note patterns](playing-note-patterns)
+

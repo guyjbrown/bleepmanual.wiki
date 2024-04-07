@@ -47,7 +47,7 @@ end
 
 At the moment there is no ability to upload your own samples. We will set up a google drive - ping us when you put something there and we will transfer it to the server for you.
 
-# saving your work
+# Saving your work
 
 Currently there isn't the ability to save files - that will come shortly. As a workaround you can copy-and-paste from the bleep interface into a text editor. At the moment, reloading the web site causes your work to be lost.
 

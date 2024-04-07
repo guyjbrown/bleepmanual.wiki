@@ -1,4 +1,4 @@
-Using random numbers is a great way to generate music. We can use a function called ``math.random`` to do this. Here is a version of the example from the last tutorial which now uses a random number to decide what to play:
+Using random numbers is a great way to generate changing patterns of pitch and rhythm. We can use a function called ``math.random`` to do this. Here is a version of the example from the last tutorial which now uses a random number to decide what to play:
 
 ```
 if math.random()>0.5 then

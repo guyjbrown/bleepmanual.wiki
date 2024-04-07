@@ -5,7 +5,7 @@ In Bleep, a **synth** is a program that makes a particular kind of sound (like a
 ```
 use_synth("voxhumana")
 play(C5)
-sleep(2)
+sleep(4)
 use_synth("funkybass")
 play(C3)
 ```

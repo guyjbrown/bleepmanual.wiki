@@ -50,3 +50,6 @@ sleep(0.5)
 play(D3,{duration=0.25})
 ```
 In bleep all durations are specified in beats. The number of beats per minute (BPM) determines how those durations are turned into time intervals. You use the command `use_bpm` to set the BPM, and usually do that at the start of your program. 
+
+**Next**: [Counting with loops](counting-with-loops)
+

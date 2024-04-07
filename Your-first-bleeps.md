@@ -6,7 +6,7 @@ To get you started, here is a tutorial that covers the basic commands in Bleep. 
 
 ### Your first bleep
 
-To make your first sound, type this into a code box and press "cue" or "run".
+To make your first sound, type this into a code box and press "cue".
 ```
 play(C4)
 ```

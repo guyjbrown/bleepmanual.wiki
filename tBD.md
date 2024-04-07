@@ -1,5 +1,15 @@
 # Notes for tBD
 
+## Examples
+
+* [beton_brut](https://bleep.sheffield.ac.uk/artist/beton_brut)
+* [circle_ov_daath](https://bleep.sheffield.ac.uk/artist/circle_ov_daath)
+* [lets_all_make_brutalism](https://bleep.sheffield.ac.uk/artist/lets_all_make_brutalism)
+
+There is also a file which demos the overdrive, distortion and compressor effects (not properly documented yet):
+
+* [distortion_demo](https://bleep.sheffield.ac.uk/artist/distortion_demo)
+
 ## Sub-bass synth
 
 This has been implemented for you. See the instructions [here](subbass).

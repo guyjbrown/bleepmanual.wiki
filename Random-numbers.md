@@ -33,7 +33,7 @@ end
 Using random numbers gets even more interesting when we make random decisions repeatedly. We did that in the example above by generating a random pitch inside the loop, but we can put an ``if`` statement inside a loop (we say that the ``if`` is **nested** inside a loop). Try this:
 
 ```
-use_bpm(100)
+use_bpm(60)
 for i=1,16 do
     if (math.random()<0.7) then
         sample("guit_e_fifths")

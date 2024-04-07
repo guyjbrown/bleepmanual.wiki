@@ -50,3 +50,4 @@ end
 
 :rocket: Now experiment! Using a ``for`` loop to repeat statements in your program is a very powerful thing. You can use it to make sequences of notes, change parameters over time, or sleep for different times. Remember, big values in the loop might cause Bleep to fall over. Just reload the web page!
 
+**Next**:[Making decisions](making-decisions)

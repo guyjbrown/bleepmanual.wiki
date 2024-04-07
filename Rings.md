@@ -20,9 +20,10 @@ id3((E4))-->id1((C4));
 
 The scale function in Bleep always returns a ring. Try this:
 ```
+use_bpm(80)
 notes = scale("minor_pentatonic",C4,1)
 for i=1,24 do
-    play(notes[i])
+    play(notes[i],{level=0.8})
     sleep(0.25)
 end
 ```
@@ -37,7 +38,8 @@ Rings are powerful features of Bleep because we provide lots of  functions that 
 ```
 the_scale = scale("harmonic_minor",D3,2)
 play_pattern(the_scale:pick(4),{
-    duration=0.25})
+    duration=0.25,
+    level=0.8})
 ```
 
 #### clone

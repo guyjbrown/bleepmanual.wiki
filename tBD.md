@@ -32,3 +32,12 @@ for i = 1, 4 do
     duration=0.25})
 end
 ```
+
+# Using your own samples
+
+At the moment there is no ability to upload your own samples. We will set up a google drive - ping us when you put something there and we will transfer it to the server for you.
+
+# saving your work
+
+Currently there isn't the ability to save files - that will come shortly. As a workaround you can copy-and-paste from the bleep interface into a text editor. Note that at the moment if you reload the web site, your work will not be stored and recalled ...
+

@@ -2,7 +2,7 @@
 
 Welcome to the Bleep manual. Bleep is an experimental live coding platform and is a work in progress. 
 
-## What is Bleep?
+## Tutorials (not all completed yet)
 
 * [Your first bleeps](Your-first-bleeps)
 * [Using synths and parameters](Using-synths-and-parameters)

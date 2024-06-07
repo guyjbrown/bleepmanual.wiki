@@ -1,5 +1,5 @@
 ## Roland TB303 Bassline (```rolandtb```)
-Simulation of roland TB3030 bassline. Both saw and square oscillators are provided with variable level. You can use the square to thicken the sound, or detune it to make a sub oscillator. Add distortion and delay for the typical TB303 bass sound.
+Simulation of roland TB303 bassline. Both saw and square oscillators are provided with variable level. You can use the square to thicken the sound, or detune it to make a sub oscillator. Add distortion and delay for the typical TB303 bass sound.
 
 Author: Guy Brown
 

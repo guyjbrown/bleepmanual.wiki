@@ -6,7 +6,7 @@ A **single-line comment** starts with a double-hyphen and runs until the end of 
 
 You can also use **block comments** in Bleep, which start with ``--[[`` and end with a corresponding ``]]``. 
 
-There is a neat trick here (see also this link). The following will not play anything because it is commented out:
+There is a neat trick here (see also this [link](https://www.lua.org/pil/1.3.html)). The following will not play anything because it is commented out:
 
 ```
 --[[

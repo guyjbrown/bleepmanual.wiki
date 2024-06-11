@@ -18,6 +18,7 @@ Welcome to the Bleep manual. Bleep is an experimental live coding platform and i
 * [Distortion and overdrive](Distortion-and-overdrive)
 * [Other effects](other-effects)
 * [About Bleep and Lua](About-Bleep-and-Lua)
+* [Comments](Comments)
 * [Bleep in India](Bleep-in-India)
 
 ## Core language

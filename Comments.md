@@ -1,10 +1,10 @@
 It's often useful to temporarily remove sections of code, to stop them from playing. You can do this by making **comments**.
 
-A single-line comment starts with a double-hyphen and runs until the end of the line. For example:
+A **single-line comment** starts with a double-hyphen and runs until the end of the line. For example:
 
 ``-- this is a comment``
 
-You can also use block comments in Bleep, which start with ``--[[`` and end with a corresponding ``]]``. 
+You can also use **block comments** in Bleep, which start with ``--[[`` and end with a corresponding ``]]``. 
 
 There is a neat trick here (see also this link). The following will not play anything because it is commented out:
 ``

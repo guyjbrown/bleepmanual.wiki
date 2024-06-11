@@ -1,4 +1,4 @@
-It's often useful to temporarily remove sections of code, to stop it from playing. You can do this by making **comments**.
+It's often useful to temporarily remove sections of code, to stop them from playing. You can do this by making **comments**.
 
 A single-line comment starts with a double-hyphen and runs until the end of the line. For example:
 

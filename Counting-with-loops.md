@@ -17,12 +17,12 @@ We can explain what the for loop is doing with a flow diagram
 
 ```mermaid
 flowchart TD:
-A[Start] --> B(Initialize counter variable) 
-B --> C{Check end condition is true?} 
-C --> |No| E[End]  
-C --> |Yes| D(execute statements)  
-D --> F(Update counter variable)  
-F --> B
+  A[Start] --> B(Initialize counter variable) 
+  B --> C{Check end condition is true?} 
+  C --> |No| E[End]  
+  C --> |Yes| D(execute statements)  
+  D --> F(Update counter variable)  
+  F --> B
 ```
 
 🚀 Experiment with different start and end values for ``i`` in the loop. If you use really big values you might cause Bleep to crash, but that's fine! Just reload the page in your web browser. You can't break anything. 

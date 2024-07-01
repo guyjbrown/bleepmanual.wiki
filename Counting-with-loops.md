@@ -13,6 +13,16 @@ end
 
 The statements between the ``for`` and ``end`` words are repeated a number of times. How many times? That is controlled by the value of a **loop control variable**, which is this case is called ``i`` (it could be any name). Starting from its initial value (which is 1 in this example), each time around the loop we add one to the value of ``i`` and stop after we have done the last value specified. In this case, ``i`` counts through 1, 2, 3 and 4 in sequence. That means that the ``play`` and ``sleep`` commands inside the loop (called the **loop body**) get repeated 4 times. 
 
+We can explain what the for loop is doing with a flow diagram
+
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
+
 🚀 Experiment with different start and end values for ``i`` in the loop. If you use really big values you might cause Bleep to crash, but that's fine! Just reload the page in your web browser. You can't break anything. 
 
 ### Using the loop control variable inside the loop

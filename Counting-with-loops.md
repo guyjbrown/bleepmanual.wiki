@@ -16,8 +16,8 @@ The statements between the ``for`` and ``end`` words are repeated a number of ti
 We can explain what the for loop is doing with a flow diagram
 
 ```mermaid
-graph TD;
-    A-->B;
+flowchart TD;
+    A([start])-->B;
     A-->C;
     B-->D;
     C-->D;

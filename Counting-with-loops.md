@@ -16,7 +16,7 @@ The statements between the ``for`` and ``end`` words are repeated a number of ti
 We can explain what the for loop is doing with a flow diagram
 
 ```mermaid
-flowchart TD:
+flowchart TD
   A[Start] --> B(Initialize counter variable) 
   B --> C{Check end condition is true?} 
   C --> |No| E[End]  

@@ -18,7 +18,7 @@ We can explain what the for loop is doing with a flow diagram
 ```mermaid
 flowchart TD
   A[Start] --> B(Initialize counter variable) 
-  B --> C{Check end condition is true?} 
+  B --> C{Check end<br>condition is true?} 
   C --> |No| E[End]  
   C --> |Yes| D(execute statements)  
   D --> F(Update counter variable)  

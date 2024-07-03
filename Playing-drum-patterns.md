@@ -6,7 +6,7 @@ drum_pattern("b--- b--- b--- b---", {
     duration=0.25})    
 ```
 
-In this drum pattern, the ‘b’ represents the sound of a drum beat and the ‘-’ represents a silent gap within the pattern. The duration of each step in the pattern is set to 0.25. Spaces in the pattern string are ignored, so the following is an equivalent statement (but harder to read than grouping the pattern into fours):
+In this drum pattern, a "b" represents the sound of a drum beat and a "-" represents a silent gap within the pattern. The duration of each step in the pattern is set to 0.25. Spaces in the pattern string are ignored, so the following is an equivalent statement (but harder to read than grouping the pattern into fours):
 
 ```
 drum_pattern("b---b---b---b---", {

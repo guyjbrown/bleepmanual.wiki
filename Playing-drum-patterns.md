@@ -16,16 +16,14 @@ drum_pattern("b---b---b---b---", {
 
 As well as this, we can start to add more complexity to the sequence by adding multiple drum sounds into the pattern. To do this, we just use different characters to represent the other sounds: 
 
-drum_pattern("b-b-xxx b x--x-b-x", 
+```
+drum_pattern("bbxh bh-h bhxh bhxx", {
+    duration=0.25,
+    b="bd_sone",
+    h="hat_gnu",
+    x="bishi_snare"})
+```
 
-{duration=0.25,  
-
-B="bd_fat", 
-
-x="bd_sone"}) 
-
- 
-
-This drum pattern adds multiple beats into the one sequence, making the pattern more complex and interesting to listen to. It uses a duration of 0.25 seconds and the B value has the sample “bd_fat” whilst the x value has the sample “bd_sone”. 
+This drum pattern adds multiple beats into the one sequence, making the pattern more complex and interesting to listen to.  
 
 🚀 Now experiment! There is a list of different available samples here. Select different ones and test how they sound. You could even add more beats, gaps or longer/shorter durations!   

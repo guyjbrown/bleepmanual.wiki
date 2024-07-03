@@ -1,8 +1,10 @@
 In bleep, a drum pattern is a string of beats which make up a drumming rhythm. To play a drum pattern you use the command ``drum_pattern``. For example, try this:  
 
+```
 drum_pattern("b--- b--- b---- b--", {
 duration=0.25
 })  
+```
 
 In this drum pattern, the ‘b’ represents the sound of a drum beat and the ‘-’ represents a silent gap within the pattern. You can also set the beat corresponding to a sample by doing:  
 

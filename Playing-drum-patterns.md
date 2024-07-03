@@ -14,9 +14,9 @@ drum_pattern("b---b---b---b---", {
     duration=0.25})    
 ```
 
-As well as this, we can start to add more complexity to the sequence by adding multiple drum patterns into the beat for example: 
+As well as this, we can start to add more complexity to the sequence by adding multiple drum sounds into the pattern. To do this, we just use different characters to represent the other sounds: 
 
-drum_pattern("B-B-xxx B x--x-B-x", 
+drum_pattern("b-b-xxx b x--x-b-x", 
 
 {duration=0.25,  
 

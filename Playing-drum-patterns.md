@@ -6,16 +6,13 @@ drum_pattern("b--- b--- b--- b---", {
     duration=0.25})    
 ```
 
-In this drum pattern, the ‘b’ represents the sound of a drum beat and the ‘-’ represents a silent gap within the pattern. Spaces in the pattern string are ignored, so this is an equivalent statement (but harder to read):
+In this drum pattern, the ‘b’ represents the sound of a drum beat and the ‘-’ represents a silent gap within the pattern. The duration of each step in the pattern is set to 0.25. Spaces in the pattern string are ignored, so the following is an equivalent statement (but harder to read than grouping the pattern into fours):
 
 ```
 drum_pattern("b---b---b---b---", {
     b ="bishi_bass_drum",
     duration=0.25})    
 ```
-
-
-This will now set each beat as a “bishi_bass_drum” making the whole beat sound completely different than before. 
 
 As well as this, we can start to add more complexity to the sequence by adding multiple drum patterns into the beat for example: 
 

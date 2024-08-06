@@ -7,10 +7,10 @@ Author: Guy Brown
 
 | parameter | minimum | maximum | default | description |
 | --------- | ------- | ------- | ------- | ----------- |
-| ```cutoff``` | 0 | 1 | 0.3 | controls the brightness |
+| ```cutoff``` | 0 | 1000 | 380 | controls the brightness |
 | ```noise``` | 0 | 1 | 0.1 | controls the amount of noise |
-| ```resonance``` | 0 | 1 | 0.5 | controls the resonance of the filter |
-| ```accent``` | 0 | 1 | 0.7 | controls the level of the attack transient |
+| ```resonance``` | 0 | 20 | 4 | controls the resonance of the filter |
+| ```accent``` | 0 | 1 | 0.33 | controls the level of the attack transient |
 | ```volume``` | 0 | 1 | 0.7 | controls the volume |
 ### WebAudio graph
 ```mermaid

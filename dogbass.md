@@ -8,7 +8,11 @@ Author: Guy Brown
 | parameter | minimum | maximum | default | description |
 | --------- | ------- | ------- | ------- | ----------- |
 | ```cutoff``` | 100 | 8000 | 700 | Controls the brightness of the sound |
-| ```volume``` | 0 | 1 | 1 | Controls the overall volume |
+| ```attack``` | 0 | 5 | 0.01 | attack time |
+| ```decay``` | 0 | 5 | 0.5 | decay time |
+| ```sustain``` | 0 | 1 | 0 | sustain level |
+| ```release``` | 0 | 5 | 0.15 | release time |
+| ```volume``` | 0 | 1 | 0.8 | Controls the overall volume |
 ### WebAudio graph
 ```mermaid
 graph TD;

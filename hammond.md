@@ -16,8 +16,6 @@ Author: Guy Brown
 | ```decay``` | 0 | 1 | 0.16 | decay of the percussion sound |
 | ```quality``` | 0 | 1 | 0.28 | quality of percussion sound |
 | ```volume``` | 0 | 1 | 0.8 | master volume |
-| ```leslie_rate``` | 0.5 | 7 | 6.6 | leslie rotation rate |
-| ```overdrive``` | 0 | 1 | 0.2 | amount of speaker overdrive |
 ### WebAudio graph
 ```mermaid
 graph TD;
@@ -36,24 +34,7 @@ graph TD;
    percgain1_id("VCA:percgain1")-->percmix_id("VCA:percmix");
    percgain2_id("VCA:percgain2")-->percmix_id("VCA:percmix");
    percmix_id("VCA:percmix")-->mix_id("VCA:mix");
-   mix_id("VCA:mix")-->distort_id("SHAPER:distort");
-   distort_id("SHAPER:distort")-->lowpass_id["LPF:lowpass"];
-   distort_id("SHAPER:distort")-->highpass_id["HPF:highpass"];
-   lowpass_id["LPF:lowpass"]-->lowlag_id("DELAY:lowlag");
-   highpass_id["HPF:highpass"]-->highlag_id("DELAY:highlag");
-   highlfo_id(["LFO:highlfo"])-->highmod_id("VCA:highmod");
-   highmod_id("VCA:highmod")-->highlag_id("DELAY:highlag");
-   lowlfo_id(["LFO:lowlfo"])-->lowmod_id("VCA:lowmod");
-   lowmod_id("VCA:lowmod")-->lowlag_id("DELAY:lowlag");
-   highlfo_id(["LFO:highlfo"])-->highspread_id("VCA:highspread");
-   highspread_id("VCA:highspread")-->highpan_id("PAN:highpan");
-   lowlfo_id(["LFO:lowlfo"])-->lowspread_id("VCA:lowspread");
-   lowspread_id("VCA:lowspread")-->lowpan_id("PAN:lowpan");
-   lowlag_id("DELAY:lowlag")-->lowpan_id("PAN:lowpan");
-   highlag_id("DELAY:highlag")-->highpan_id("PAN:highpan");
-   lowpan_id("PAN:lowpan")-->stereomix_id("VCA:stereomix");
-   highpan_id("PAN:highpan")-->stereomix_id("VCA:stereomix");
-   stereomix_id("VCA:stereomix")-->audio_id("audio");
+   mix_id("VCA:mix")-->audio_id("audio");
    percenv_id[/"ADSR:percenv"\]-.->percmix_id("VCA:percmix");
    env_id[/"ADSR:env"\]-.->mix_id("VCA:mix");
 ```

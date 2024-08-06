@@ -9,6 +9,10 @@ Author: Guy Brown
 | --------- | ------- | ------- | ------- | ----------- |
 | ```cutoff``` | 0 | 6000 | 1600 | cutoff of the filter |
 | ```vibrato``` | 0 | 5 | 0.85 | amount of vibrato |
+| ```attack``` | 0 | 5 | 0.2 | attack time |
+| ```decay``` | 0 | 5 | 0.1 | decay time |
+| ```sustain``` | 0 | 1 | 1 | sustain level |
+| ```release``` | 0 | 5 | 1.2 | release time |
 | ```volume``` | 0 | 1 | 0.8 | overall volume |
 ### WebAudio graph
 ```mermaid

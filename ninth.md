@@ -7,9 +7,14 @@ Author: Guy J Brown
 
 | parameter | minimum | maximum | default | description |
 | --------- | ------- | ------- | ------- | ----------- |
-| ```cutoff``` | 100 | 8000 | 2000 | cutoff frequency |
+| ```cutoff``` | 100 | 8000 | 2500 | cutoff frequency |
 | ```vibrato_rate``` | 0.1 | 10 | 4 | vibrato rate |
-| ```vibrato_depth``` | 0 | 20 | 5 | vibrato depth |
+| ```vibrato_depth``` | 0 | 20 | 3.5 | vibrato depth |
+| ```attack``` | 0 | 5 | 0.01 | attack time |
+| ```decay``` | 0 | 5 | 0.2 | decay time |
+| ```sustain``` | 0 | 1 | 1 | sustain level |
+| ```release``` | 0 | 5 | 0.1 | release time |
+| ```volume``` | 0 | 1 | 0.7 | overall volume |
 ### WebAudio graph
 ```mermaid
 graph TD;

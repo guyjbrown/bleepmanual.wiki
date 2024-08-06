@@ -8,6 +8,11 @@ Author: Guy J Brown
 | parameter | minimum | maximum | default | description |
 | --------- | ------- | ------- | ------- | ----------- |
 | ```cutoff``` | 100 | 3000 | 1000 | cutoff frequency |
+| ```attack``` | 0 | 5 | 0.1 | attack time |
+| ```decay``` | 0 | 5 | 0.2 | decay time |
+| ```sustain``` | 0 | 1 | 0.8 | sustain level |
+| ```release``` | 0 | 5 | 0.1 | release time |
+| ```volume``` | 0 | 5 | 0.7 | release time |
 ### WebAudio graph
 ```mermaid
 graph TD;

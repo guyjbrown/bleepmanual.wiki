@@ -14,6 +14,10 @@ Author: Guy J Brown
 | ```lfo_rate``` | 1 | 8 | 5 | LFO rate |
 | ```lfo_depth``` | 0 | 100 | 25 | LFO depth |
 | ```lfo_delay``` | 0 | 2 | 1.5 | delay before LFO fades in |
+| ```attack``` | 0 | 5 | 0.01 | attack time |
+| ```decay``` | 0 | 5 | 2 | decay time |
+| ```sustain``` | 0 | 1 | 0 | sustain level |
+| ```release``` | 0 | 5 | 0.8 | release time |
 | ```volume``` | 0 | 1 | 0.8 | master volume |
 ### WebAudio graph
 ```mermaid

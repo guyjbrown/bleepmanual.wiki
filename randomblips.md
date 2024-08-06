@@ -8,9 +8,12 @@ Author: Guy Brown
 | parameter | minimum | maximum | default | description |
 | --------- | ------- | ------- | ------- | ----------- |
 | ```cutoff``` | 0 | 1 | 0.5 | controls the brightness of the sound |
-| ```decay``` | 0 | 1 | 0.5 | controls the decay time of the envelope |
 | ```randomness``` | 0 | 1 | 0.5 | the amount of randomness |
 | ```sub_level``` | 0 | 1 | 0.5 | controls the level of the sub oscillator an octave below the note you play |
+| ```attack``` | 0 | 5 | 0.01 | attack time |
+| ```decay``` | 0 | 1 | 0.2 | controls the decay time of the envelope |
+| ```sustain``` | 0 | 1 | 0 | sustain level |
+| ```release``` | 0 | 5 | 0.1 | release time |
 | ```volume``` | 0 | 1 | 0.7 | overall volume |
 ### WebAudio graph
 ```mermaid

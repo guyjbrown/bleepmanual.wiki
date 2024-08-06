@@ -8,7 +8,11 @@ Author: Guy Brown
 | parameter | minimum | maximum | default | description |
 | --------- | ------- | ------- | ------- | ----------- |
 | ```release``` | 0 | 1 | 0.2 | the length of the envelope release |
-| ```volume``` | 0 | 1 | 0.5 | overall volume |
+| ```attack``` | 0 | 5 | 0.453 | attack time |
+| ```decay``` | 0 | 5 | 0 | decay time |
+| ```sustain``` | 0 | 1 | 1 | sustain level |
+| ```release``` | 0 | 5 | 0.1 | release time |
+| ```volume``` | 0 | 1 | 0.7 | overall volume |
 ### WebAudio graph
 ```mermaid
 graph TD;

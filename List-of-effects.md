@@ -53,6 +53,12 @@
 
 ### mono_delay
 
+| Parameter name | Description | Range |
+| ---------------| ------------| ----- |
+| ``delay`` | delay in seconds | 0 to 1 |
+| ``pan`` | stereo pan position of the delays, negative to left, positive to right | -1 to 1 |
+| ``feedback`` | feedback amount, values close to 1 will go on forever! | 0 to 1 |
+
 ### overdrive
 
 | Parameter name | Description | Range |
@@ -75,6 +81,14 @@ This is an attempt to model the Electroharmonix Small Stone phaser much used by 
 | ``resonance`` | set the resonance, larger number give a stronger effect | 0 to 1 |
 
 ### stereo_delay
+
+| Parameter name | Description | Range |
+| ---------------| ------------| ----- |
+| ``leftDelay`` | left channel delay in seconds | 0 to 1 |
+| ``rightDelay`` | left channel delay in seconds | 0 to 1 |
+| ``spread`` | stereo spread of the left and right channels, 1 pans them hard left and hard right | 0 to 1 |
+| ``feedback`` | feedback amount, values close to 1 will go on forever! | 0 to 1 |
+
 ### thick_phaser
 
 | Parameter name | Description | Range |

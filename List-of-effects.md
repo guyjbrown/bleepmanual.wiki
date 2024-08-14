@@ -5,6 +5,14 @@
 | ``rate`` | rate of panning (Hz) | 0.1 to 10 |
 | ``spread`` | extent of stereo effect | 0 to 1 |
 
+### chorus
+
+| Parameter name | Description | Range |
+| ---------------| ------------| ----- |
+| ``rate`` | rate of the chorus (Hz) | 0.01 to 15 |
+| ``spread`` | extent of stereo effect | 0 to 1 |
+| ``depth`` | depth of the chorus effect | 0 to 1 |
+
 ### compressor
 
 | Parameter name | Description | Range |
@@ -65,14 +73,6 @@ This is an attempt to model the Electroharmonix Small Stone phaser much used by 
 | ``feedback`` | amount of feedback in the phaser network | 0 to 1 |
 | ``depth`` | the depth of the phaser effect | 0 to 1 |
 | ``resonance`` | set the resonance, larger number give a stronger effect | 0 to 1 |
-
-### chorus
-
-| Parameter name | Description | Range |
-| ---------------| ------------| ----- |
-| ``rate`` | rate of the chorus (Hz) | 0.01 to 15 |
-| ``spread`` | extent of stereo effect | 0 to 1 |
-| ``depth`` | depth of the chorus effect | 0 to 1 |
 
 ### stereo_delay
 ### thick_phaser

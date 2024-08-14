@@ -99,3 +99,11 @@ This is an attempt to model the Electroharmonix Small Stone phaser much used by 
 | ``depth`` | the depth of the phaser effect | 0 to 1 |
 | ``resonance`` | set the resonance, larger number give a stronger effect | 0 to 1 |
 
+### tremolo
+
+| Parameter name | Description | Range |
+| ---------------| ------------| ----- |
+| ``rate`` | rate of the tremolo effect (Hz) | 0 to 100 |
+| ``spread`` | extent of stereo effect | 0 to 1 |
+| ``depth`` | the depth of the tremolo effect | 0 to 1 |
+

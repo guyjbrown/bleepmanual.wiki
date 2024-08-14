@@ -6,18 +6,18 @@ Think of this as a stack of plates. Each plate is an effect. The signal to be ef
 
 For example:
 
-``
+```
 push_fx("chorus",{wetLevel=0.8,dryLevel=0.2})
 push_fx("reverb_large",{wetLevel=0.4})
-``
+```
 
 Any sound produced by a synth or sampler now goes through a chorus first and then a reverb. The wetLevel and dryLevel control how much of the effected (wet) and uneffected (dry) sound are passed through to the next stage. 
 
 If we now did 
 
-``
+```
 pop_fx()
-``
+```
 then the last thing added to the effects chain (the reverb) is removed and the sound is now processed by the chorus only. 
 
 

@@ -13,7 +13,7 @@ push_fx("reverb_large",{wetLevel=0.4})
 
 Any sound produced by a synth or sampler now goes through a chorus first and then a reverb. The wetLevel and dryLevel control how much of the effected (wet) and uneffected (dry) sound are passed through to the next stage. 
 
-If we now did 
+If we now do 
 
 ```
 pop_fx()

@@ -1,0 +1,1 @@
+Effects such as reverberation ("reverb"), delay and chorus can make a huge difference to how your music sounds. Bleep provides a lot of different effects that are listed [here](https://github.com/guyjbrown/bleepmanual/wiki/List-of-effects). 

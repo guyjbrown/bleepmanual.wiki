@@ -59,6 +59,12 @@ This is a decent approximation of a Leslie rotating speaker (for the "hammond" s
 | ---------------| ------------| ----- |
 | ``speed`` | Rate of the speaker rotation (Hz) | 0 to 100 |
 
+### lofi
+
+This is experimental and possibly not very useful. Just occasionally it sounds good on something. Basically it attempts to emulate a bitcrusher by passing the audio through a stepped shaping function to reduce the "bit depth" but it doesn't quite sound like a bitcrusher. Note that low amplitude signals can completely disappear when passed through this. That's a feature, not a bug. 
+
+There are no parameters for this one. 
+
 ### mono_delay
 
 | Parameter name | Description | Range |

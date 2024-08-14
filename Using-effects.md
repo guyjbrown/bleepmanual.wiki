@@ -2,7 +2,7 @@ Effects such as reverberation ("reverb"), delay and chorus can make a huge diffe
 
 You can think of each effect as like a guitar effects pedal. Bleep allows you to connect effects together in a very flexible way. 
 
-![](https://github.com/guyjbrown/bleepmanual/blob/main/fulwood-flanger.png)
+![](https://github.com/guyjbrown/bleepmanual/blob/main/eccleshall-echo.png)
 
 Effects can be chained together so that the output of one goes into the next. For example, you could pass a synth or sample through a chain of effects such as distortion -> chorus -> reverberation. To do this, we think of the effects chain as a **stack** and use commands to **push** effects onto the stack or **pop** them off. 
 

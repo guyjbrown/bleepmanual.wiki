@@ -66,7 +66,14 @@ This is an attempt to model the Electroharmonix Small Stone phaser much used by 
 | ``depth`` | the depth of the phaser effect | 0 to 1 |
 | ``resonance`` | set the resonance, larger number give a stronger effect | 0 to 1 |
 
-### roland_chorus
+### chorus
+
+| Parameter name | Description | Range |
+| ---------------| ------------| ----- |
+| ``rate`` | rate of the chorus (Hz) | 0.01 to 15 |
+| ``spread`` | extent of stereo effect | 0 to 1 |
+| ``depth`` | depth of the chorus effect | 0 to 1 |
+
 ### stereo_delay
 ### thick_phaser
 

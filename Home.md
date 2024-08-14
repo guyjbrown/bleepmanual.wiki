@@ -13,6 +13,7 @@ Welcome to the Bleep manual. Bleep is an experimental live coding platform and i
 * [Rings](Rings)
 * [Playing note patterns](Playing-note-patterns)
 * [Playing drum patterns](Playing-drum-patterns)
+* [Using effects](Using-effects)
 * [Reverb and delay](Reverb-and-delay)
 * [Modulation effects](Modulation-effects)
 * [Distortion and overdrive](Distortion-and-overdrive)

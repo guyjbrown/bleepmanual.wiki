@@ -1,4 +1,4 @@
-## Bass pad (```brasspad```)
+## Brass pad (```brasspad```)
 A brassy pad with added fifth
 
 Author: Guy J Brown

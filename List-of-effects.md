@@ -56,6 +56,8 @@
 
 ### pico_pebble
 
+This is an attempt to model the Electroharmonix Small Stone phaser much used by Jean-Michel Jarre in Oxygene. Combined with the "synthstrings" synth it does a pretty passable job. 
+
 | Parameter name | Description | Range |
 | ---------------| ------------| ----- |
 | ``rate`` | rate of the phaser (Hz) | 0.1 to 10 |

@@ -51,6 +51,15 @@
 | ``feedback`` | Amount of feedback, higher values give a stronger effect | 0 to 1 |
 | ``depth`` | The maximum deviation from the delay (ms) | 0 to 10 |
 
+### gainpan
+
+Provides simple controls for adjusting level and panning. 
+
+| Parameter name | Description | Range |
+| ---------------| ------------| ----- |
+| ``level`` | The gain level applied | 0 to 2 |
+| ``pan`` | stereo position | -1 (left) to 1 (right) |
+
 ### leslie
 
 This is a decent approximation of a Leslie rotating speaker (for the "hammond" synth, but of course you can use it on anything, including samples). Real Leslie speakers have two switchable settings. Use a slow speed of 0.66 Hz for the "chorale" effect and a higher speed of 5.67 Hz for the "tremolo" effect. 
